@@ -1,119 +1,182 @@
 {
- "updatedAt": "2026-12-23T20:29:41.738220Z",
+ "updatedAt": "2026-12-24T00:42:11.891152Z",
  "sections": {
   "news": {
    "sourceUrl": "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja",
    "items": [
     {
-     "title": "米国株、ダウ反発で始まる ディフェンシブや消費関連に買い",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N2ZpZTcyS054MGRWMTVRT1Q0QVFHallvcm4ycm03RlJhRFlWOURGV2g5SlJ3aWtBTnF6UlM1ZW9zb2RDTFJuUl9keVVRbV9nLWRvUHZLaFFYdUg1Sjg1T0JhTXU3aVl2YjA4Tg?oc=5",
-     "pubDate": "2026-12-23T15:00:40Z",
+     "title": "【競輪】２４日開催のレースをすべて順延 車両情報システムに不正アクセス（東スポWEB）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNjhoZFRfMHR4Y1Ztb2thQzExSkpaaENEQXYwakNKOTZNbUhDZ0xYRHc5eS1HMHM5eEh4RGFmcVM4eFBoMUdRSERObHNEbUhyYWNsNGE1OE1KWGM3RXM1NGx0MnpWNjFXVnYyY1RVMUFvRzAyRl9DWlk0dzRqcVk?oc=5",
+     "pubDate": "2026-12-24T00:00:35Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "平昌五輪金ザギトワが現役引退を正式発表「一歩を踏み出すのは難しかった」…秋田犬マサルの近況明かす",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UQnVybWc0Rldpc0Y0OHlHOENHbFdfVWxKZTNZd0k4RFU0bkNid213OWlVRi0zcnR0cUR6a1FhTFZWb1dwVkJ1dXNoaVNKbEVWNzA0V0tlQnZiWGpJRUFOOEQ2S25LTjJlSFA0eg?oc=5",
+     "pubDate": "2026-12-23T23:16:00Z",
+     "source": "読売新聞",
+     "summary": ""
+    },
+    {
+     "title": "２４日の株式相場見通し＝反発か、米中貿易休戦の期限延長でリスクオン",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85LUxJdDBDYkt0TG1LM0Z0dGVBSFhoYkhrS2VaQi1DWU5RRVhacUhCQ1ZrZGU3aXVlOWV0TUttNmdOVkVZbTVLOUg0eThNWXItcEIwbGNXOGVCdWUxNkRydA?oc=5",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "株探",
+     "summary": ""
+    },
+    {
+     "title": "音の移動がよりスムーズ！音質もコスパも抜群なデノン「AVR-X3900H」のチャンネルエキスパンダーを試す[Sponsored]",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XdGh2WkFsdEJZc1RHWk1vcnlETmlXWV8yakZoa0tzT184TTJORkxDeHNOeVZYQVZwQ1QxWHIwSzQydVIyVnI5ODIwdXhzT01TVHFJRGNaNWdGU2RRd1lIbFFHd1FRTDZ5a1BVdkV0QQ?oc=5",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "AV Watch",
+     "summary": ""
+    },
+    {
+     "title": "沖縄で180万人にPFAS汚染のおそれ 米軍嘉手納基地の泡消火剤が原因か アメリカ・NYタイムズ",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcnRqX1I3aVhVaTdMdGVuRG4zT1d3S0RQeURVLURSc0laMU1faXJlc3ppb3ZzVEF6RGFUMmhuVzJlTU1VTkRFa0ZtVm56M20zb3dJaDI1blh2Vi1VWTZvSWpyTGRWTmJVa0dyX1RvdlNpY080blBVOEFwWTZtQWM?oc=5",
+     "pubDate": "2026-12-23T22:57:42Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "ウクライナでXmas一時停戦始まる",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NQ3pyQm1jcXdkdlE2akJtOGRvaVVKd1R6TXBLSFc1djZ4Y0hMU2dJYUpwVXVJQlBpRUdXX1lxTU53aGpOWVkyOEdrY0dRdzJm?oc=5",
+     "pubDate": "2026-12-23T22:46:34Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "国連総会 暫定事務総長を任命",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BbEszUU52bFhSQVZTZUc4SGcwbXByeTItZk1kUjctRG5xU0E3MnlJbGJfQnEyRmUtMjR6X3BVMGp4aTNOWXR3THUtemFxTEVi?oc=5",
+     "pubDate": "2026-12-23T22:36:51Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "今日の株価材料（新聞など、24日）日産自がトヨタとエンジン提携交渉",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oMVZEQzcxbWF0SklyVzFzaEcxRjNQUGtpRmdEaHZPaGNBM05aTC1wVVJYcG02dWJEdlgxc0wzNnhEc2s1T1hNRjVyWDNJa05GM29JRlYxcUJQd3BLMENycUFseFFCX0xCaEdVeA?oc=5",
+     "pubDate": "2026-12-23T22:34:06Z",
      "source": "日本経済新聞",
      "summary": ""
     },
     {
-     "title": "栃木県上三川町の強盗殺人で益田和彦容疑者の有力情報に懸賞金８００万円…捜査本部に「もう国、出とうけんよく分からんです」と電話",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rSnM5WU1GaEVvRnl0UHZuZmp2NV9KM2p5azRJM2hjLTlsT1JjTk5PVDc1XzVobk1rd3VaTXdxTGxXbzBybkQ4ZEZYNWRiT3FtSXNLNkV3Y3N4b3ZmYy1hTUpnVTYyWHZBNTNZc2xtQXE0QQ?oc=5",
-     "pubDate": "2026-12-23T15:00:00Z",
+     "title": "陸尉死亡 報告遅れに首相が苦言",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Fc2x0aWpiRkxFOHdMdnFOUFNxOXY4UkZBdTRCTkNoNEFhOG9wVkRCZUxmb21EVXlmWkU4WjB4UkxmS1NRMW1HSVR3bjRFZHI1?oc=5",
+     "pubDate": "2026-12-23T22:25:03Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "米中、貿易休戦6カ月延長で合意 来年7月10日まで＝米財務長官",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oSk1pTnZSMEoxMk96cERmY3VLSkI1em4tdXpsMDQ4cjFaSl8yZFMzajJPR3FUdFZJRk15MzJTSmk1QldzVTdySnVMTWs1czFO?oc=5",
+     "pubDate": "2026-12-23T22:20:37Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1） Claude CodeなどAIエージェントの利用者も更新を|セキュリティニュースのセキュリティ対策Lab",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSU1zaEoxck8zWXQ4Vnh5TFR6WWJ0RG9ZdklVcXRyaVVIX1oyNWxOVnI5YnR0RWZSeG1wdDNLVy0xMmU5d3dpeWMxSmpPVnBGQVhRRkM1MC1zOVVJNlNCNHJZUVBSLWIwMUNVMFIwcGQyYlJqcGJJcm9kdzhzV0FFSy1mQTVMZTluZFB3UGJvd0tLMXlSckRMQWxvOVUtWk8xT21Ld28yNWV3eEk?oc=5",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "合同会社ロケットボーイズ",
+     "summary": ""
+    },
+    {
+     "title": "ブローバの電子式音叉時計「アキュトロン」から新作3モデル - 往年のアルファ型ケースも復刻",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HTU1fVHRKRWZNd1VSOTlGZ1Q5U0RSdnZBcC1LaGtCTzN3ZnFodjNLQTFJeXo1QXh4S0pVRXBvcmtjaVowNlBjVXotaWJlRmxWNmpURlpZMEtMMjhXU0NRdlRrVU9wMm8?oc=5",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "マイナビニュース",
+     "summary": ""
+    },
+    {
+     "title": "NY株反発、325ドル高 5万ドル回復、半導体株に買い（時事通信）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54NVoteW83MUhjeW15ZjdDY05FRHVDMTl0WG5jME1hZXpHRFFkdWZXVlpwRkhrdkx0Y2Z5VEtEbk9PT01vS1lnN0t5cjlRdERURU9SdUcxUEs5YkFRT0lRQkMyT2UtdmpERHBtb000UGhNNFg5cXNQSUo0bmNoWVU?oc=5",
+     "pubDate": "2026-12-23T21:35:31Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "＜波うららかに、めおと日和＞最終話きょう放送 “なつ美”芳根京子、実家へ戻る決心 “瀧昌”本田響矢に手紙を残す",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1adnBNUTkyR1BZT3l3VTlyazRMQWJHY0N6cDR3ZnJ5SnNGbk5FOXZjZm5Sa2ZfNDdZdTc2SzRaOVgwOHNrc3ZBbHVmV3NIRU5QTnMwWFcxYlhqM0F2a1RqUmEzNUZKOFI5RGFDYzZsZ2F2bVJSOUZIbDQtT2xfSzA?oc=5",
+     "pubDate": "2026-12-23T21:18:00Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "金曜ロードショーで『ハリー・ポッター』シリーズ第1作から4週連続放送！4週目の放送作品は後日発表",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TV0N0ajVYNDZUbHF5ZVdWUUlKeVVMZXFwN2dXVWg5bzg3Z2NKZHhfSTdUVS1PVmxVYndtNVVmT2FvM1dzU0pVbDdNZUIzbjBDeHFKN2RMRGhhN0E1WG1VR0lFUjVBMXBhN29QVmtmTlJLOGdaajY5MkNkRTJCR2c?oc=5",
+     "pubDate": "2026-12-23T21:04:47Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "【サッカー天皇杯】ベスト4でそろう 唯一J2の横浜FCが横浜FM下して初の4強入り 柏が前回王者の町田に4発圧倒",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdWxKUExfYWFJQzVkd09MQkNvTXdPMDhhWG1PZlZpZUJzanpLcjhqMi1nbUxsTU9ydno4cnN1R1gwb2JIM1loci14VUk3RF9yT1Y5ckRRdGFSeWNMektRa0J6cm4yQkNkN2ZzMUw1ZFhTdEkxVC1hWm5rbkhZUlE?oc=5",
+     "pubDate": "2026-12-23T21:01:00Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "【独自】ハワイゴルフ公費払いか 蔵内氏らプレー、業者「環境調査費」名目請求 福岡県議会の海外活動",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVGRLWm1YNl94OUd3TV9kTjJhWlRKYUl6YURKU3dxTGw3RS15NEVoLV9GazZpcFRLWTdSeTVFUHI5V2VBSWowcVdETkNoS1BlQ1pCSHFB?oc=5",
+     "pubDate": "2026-12-23T21:00:00Z",
+     "source": "西日本新聞me",
+     "summary": ""
+    },
+    {
+     "title": "名古屋で現金約1億2000万円強奪か 催涙スプレーかけられ男性けが 前日にも類似事件（TBS NEWS DIG Powered by JNN）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aUlIVXdmWTlsR3Y5dXAwRGc1LWMtY05Xal9zOUhkNnJNZnFvMWhfcmxkQzFVTDBDV1FEbFhvLUNMUHFkM2k2Qm9qdHI3SFV2a0ZLRkdPejRsRWxrRi1YS2Y0WW11OVBzdzFIVlNNV00wUjlUQjRmNXRVdXZxc00?oc=5",
+     "pubDate": "2026-12-23T20:06:26Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "柳楽優弥主演のミステリードラマ、初回犯人役は大泉洋「こんなワクワクする光栄な仕事はない！」…来年１月期ＴＢＳ「Ｍｒ．ＭＹＳＴＥＲＹ？」（スポーツ報知）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMVREYVlWcWVZZGVIZWg1VzZsU0tDREVndE9KbmFVRUNqTHlYY0l6TDFKR2o0bzRtY0RFRmhxSEFXOTVuSm80eGdJR1IwclFnN085SFVUQlpTSERub2NBalliTnozTzNNSXptUkljeDhTSjhMWlE2SnBDRHg1UXc?oc=5",
+     "pubDate": "2026-12-23T20:05:23Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "輪島朝市の露店は市外者に開放、和倉温泉・加賀屋はダウンサイズで高級化…復興のカギ握る観光の顔",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WUHNPLTd2SG5zdUVNVmZJUzNhR0x5WU9NelBfNWhFeFh0cFEtc1lVbFE2Yks1YzFTdWdwbnNMVnJrVHozV0FLbkxSa2w0cTRaVFNIc294a0FRUks1YXQ4UVdyNXYwdw?oc=5",
+     "pubDate": "2026-12-23T20:00:00Z",
      "source": "読売新聞",
      "summary": ""
     },
     {
-     "title": "ザギトワさん現役引退発表 フィギュア、18年五輪金 秋田犬「マサル」は元気",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU1BkV01uemtNX0JlMWhNV2gtQWZCX1huZ2Y0b0VhSUw2RjdkcVJ1YVJuU3dLZXBsY05kUDFocXBYcnRDd1FRbjduUUxyU1Jzd0pkeEJnaGQxbFlRdGRCLWhSVnYxcU8yMm0wTDRWdG1vMHI5SHc?oc=5",
-     "pubDate": "2026-12-23T14:38:25Z",
-     "source": "産経ニュース",
+     "title": "就職難の韓国学生、怒り爆発「弾劾は不公正」 AI時代で雇用厳しく",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YckJsME45QUF1T0dvYldhZ1pWMlRHTkVoV3IxS2NBNlZZZmV2cmRsLXQ4NmRtWW5XQVljZWthX2c1dUdrQTZZNDg5NkxZVEZDN3R3eGRPeVlxeDJpYmIxbzRRRFN0M3g1UVRKVw?oc=5",
+     "pubDate": "2026-12-23T20:00:00Z",
+     "source": "日本経済新聞",
      "summary": ""
     },
     {
-     "title": "ロ、クリスマス停戦順守へ ウが違反なら「大規模」対応（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bV9XdGNXZjBWTEpyVVk2QlEyTGtDcXFXaUxvMElEeUxxU1hhb1pBZFY2RUhOcU1NRmhkN0VwVU1OSEFPLWgyYkdBclBWVXVmYVQ1M05oNmgzcjhXSDNuMWQ3ejBvb3ZjajRoN1BxYjFJRkVTV1JKNHQ4aUg4LVk?oc=5",
-     "pubDate": "2026-12-23T14:36:38Z",
-     "source": "Yahoo!ニュース",
+     "title": "骨董品配置ローグライク『Fortune Seller』24時間限定で無料配布中、Epic Gamesストアにて。今年出た新作、いまだけ無料",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5obU90ZV9TYW1jY0trSEFXQVBYeDlvOG1hbVRMV3VjMklISFpjZGZIaUc1ZjR2SUd5WUZYQVBxcXJ6aWlxY29hVU1mOHdJSzBVOWdROVV6RWtCQXQ4Zk9wWW16S1g2djhFVEhtU1BDS0pvQQ?oc=5",
+     "pubDate": "2026-12-23T16:00:20Z",
+     "source": "AUTOMATON",
      "summary": ""
     },
     {
-     "title": "「絶対に負けたくない」町田破った柏FW藤尾翔太、天皇杯“個人連覇”へ「狙うしかない」（ゲキサカ）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVF82VW1YWWhnOG41MloySHdQU0QyMFNDcnRoQzhYczVXVTduXzA1ZGhORzVZRW9BMmFzeXNybURMLUZ4NTZJRlZ0N1ZKTUtxa1JESFc4LXVCQ1RGX0RjUzZ5RlFIUDVDYUJlYzY1LUh3aDI1M1VyQllRSGpUV28?oc=5",
-     "pubDate": "2026-12-23T14:19:01Z",
-     "source": "Yahoo!ニュース",
+     "title": "イラク南部海域で緊張激化、タンカー2隻に無人機攻撃 死傷者なし＝当局",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nYy1kYklYb3UyRlRTNzFZR1VTRmw3VXhQN2RmRGRBNHgyaUItNW9MWk4zNmNJYU1qVmo0RUhTMjJIdkpKcFhtMkRPckw3WDZRbm1xTk9RMThMQlpVWVBJYXVRT3FoUHZzX3hZbjlCSmkwdmdOeVZNaVA2OHNHZ9IBgwFBVV95cUxNWll3SUtncUZUbDJXeFdDZnd4d0E1ZXpFeGNLcHZBeGwzb0l6VFZHaG50QUIyTzVMSUlGMGxYbkRiNWdJbU5PWWVsT3R0OHdsMFZqUUpSLWx3YzdYaWNrZDdmMURtRkR2bjBvTzlzSGN2dWt1X01qUUw1Z0tBcGJzUUo5OA?oc=5",
+     "pubDate": "2026-12-23T15:38:23Z",
+     "source": "ｄメニューニュース",
      "summary": ""
     },
     {
-     "title": "【市場反応】米・11月コアPCE価格指数は予想外に加速、3年ぶりの高水準、来年の利上げ織り込むドル買い加速(フィスコ)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlNTYXM3WHN4U3ZkQzBpNU5aWDlHdm1RUHFUT2daa0tMT2VKeTN2d05GNllRWUpRUHJkSzRqRGdXeC1fYWVWQ3R5RFNxZ3ptMm94T2U5WUtWVUJDcmRZdS1jdi1ld3Fxb1R5eWRyaXlKVHVVLXJlMVRzUllNbmlhc3dldU1kbVU?oc=5",
-     "pubDate": "2026-12-23T14:15:25Z",
-     "source": "Yahoo!ファイナンス",
+     "title": "［新潟県の天気・気象情報］26～27日ごろにかけ北陸地方で警報級大雪の恐れ 新潟地方気象台が注意呼びかけ",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UXVZbGtnMWx6REtLTVM5Q2lqbTBPMEZkekR0d2VGaUtNQ1lyMm1pdTVYYi1pUENPNGVmbWtGeFY1V0hDb1I5c2tDREN6QnkwVDg4V3RoVGZSTUFNd2c?oc=5",
+     "pubDate": "2026-12-23T14:50:00Z",
+     "source": "新潟日報",
      "summary": ""
     },
     {
-     "title": "臨時国会 政府提出法案が全て成立",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qZm9LOEFGdF9nZzY2ZmRWNkpvend4RzZOUHVqak5uS3Zzam1KdEk2YlViWFJRSHBJM08yOGE1ckJEdV9pWXRKbkFPNFdaWWt4?oc=5",
-     "pubDate": "2026-12-23T14:12:55Z",
-     "source": "Yahoo!ニュース",
-     "summary": ""
-    },
-    {
-     "title": "領空侵犯の飛行体撃墜 フィンランド ロシアの関与指摘も",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80bmgxUkRpWlhBZHpCUTF0UmVYUDlvS2hIRTRoMFdkX3VoMGZmRGpMaG81eldNRDFnSzN1QWw0OEZRemJ4MlF1cVluQUFuWVVHS3hsYlozcE1ld1RrRUQ5akZzdnhjVE9DSWZmbG9peDNVZUtDYWc?oc=5",
-     "pubDate": "2026-12-23T14:10:43Z",
-     "source": "産経ニュース",
-     "summary": ""
-    },
-    {
-     "title": "3両目と4両目をそれぞれ2つに切断か 京成電鉄押上線の脱線事故",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42amVSamJRRUZwWVBGb0hZUFZsdEFCNEdvNTU5VHRKbTZKWTdNaENTd1hEMDZwMlE3RWlOM21uX3VCYVVKYUJvdWNDc0I1YlVZUFlzN1FRMWxLOFdONWtzX0N4MlVPTXBvUXlyNlNZdUp4UQ?oc=5",
-     "pubDate": "2026-12-23T14:01:14Z",
-     "source": "テレ朝NEWS",
-     "summary": ""
-    },
-    {
-     "title": "乃木坂46池田瑛紗＆ダウ90000蓮見翔「SAVE MONEY」で番組史上最高額240万円を獲得 賞金の使い道明かす",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMd1doTlh4Y3hWQUJiMGlseU91Ynl4bS1falZ3MjBvbEdDTXMtRXlPcjlYLVUweVpQb0stQ2w5SlFXdGlsdEVtTUJUUdIBR0FVX3lxTFBBMGpVTmhpakZqRGtsRU5sZjh0Uzh4MUxaNTVtYW96X0ZUakszdi0zRk9rOGFlUXN3ck9TNTVIR2FBYlNudGNj?oc=5",
-     "pubDate": "2026-12-23T13:54:00Z",
-     "source": "モデルプレス",
-     "summary": ""
-    },
-    {
-     "title": "【速報】同志社、教育の中立性検証案を遺族に提示",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xdnlfNGFvSnZKYTR6YUlfUXZmb3c1S1Z5UGlmNjhZYlpUVVlUWjg3a1BydVJnclhIaTlfR3dLeVIzNU5hRDJ1aVg0UQ?oc=5",
-     "pubDate": "2026-12-23T13:18:20Z",
-     "source": "47NEWS",
-     "summary": ""
-    },
-    {
-     "title": "自衛隊員死亡で高市首相「私にもう少し早い報告があれば良かったというのが正直な気持ちだ」",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wM1N5Wkp0OWhHMzY3WjhNN24yaFNwVDVoVWQyNUVoSVdLM2lXeTJyeXcyOTR4a1lSVVpFWGtkdkYyOEdzWmZkR1lwN3RUVjJEcGhnXzRtLU0yTzY0RXlmUnVXMFJtQQ?oc=5",
-     "pubDate": "2026-12-23T13:18:00Z",
-     "source": "読売新聞",
-     "summary": ""
-    },
-    {
-     "title": "アメリカのグラス駐日大使「日本は侵略を抑止し、この極めて重要な地域の安定を守る中核を担う決意示した」…安保３文書の改定で寄稿（読売新聞オンライン）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acTJaWElOYmxiM2lvdTFCSzdPdkUyMGRWLUY4WUVIb01DdHh0XzZ3SS1JOVFYYTh5S1VfVHgwZzNmWDBhbzN3dHR1aXE1czdVYmRyMFVqUUNiRmdaVU9LbzJIX3dLekJxR3hVSjNnR2F0V3FwZVBYWUV5c0xUc00?oc=5",
-     "pubDate": "2026-12-23T13:12:16Z",
-     "source": "Yahoo!ニュース",
-     "summary": ""
-    },
-    {
-     "title": "トヨタと日産がエンジン提携交渉、自動車業界地図塗り替えの可能性も",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10NTQ2eUUzdGhoVFpfdTJrNmNMSXQxb01Nang5ODQzR1JFaVZSdWNqbU1ZZFU1bDJ3cDFVM2stUTZseGxrcEZaZmxBdjdxQ2ROMVBaRUR0VnJKWFFwQ0lRWVNMeDA?oc=5",
-     "pubDate": "2026-12-23T12:34:00Z",
-     "source": "読売新聞",
-     "summary": ""
-    },
-    {
-     "title": "小関裕太、同級生・京本大我と“初仕事”！互いにハリポタファン判明で「知れてうれしい」（テレビ朝日系（ANN））",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Um9NOGh2WkVjbzhNX0RMbU5oZEZfV0t3Z3F3TGc2Z1RBZnBtN3Y2ZlFfRlVKVDFUQThlLUo2SlRWa0M5T0ZjSkp1VEx1bDBiUnJUeUNUaVBzNnZoZm1SSmZMVkhzTW54R0RLZ1M5YWlxeGZJVDNQQmJPQjVlWG8?oc=5",
-     "pubDate": "2026-12-23T11:54:15Z",
-     "source": "Yahoo!ニュース",
-     "summary": ""
-    },
-    {
-     "title": "永山瑛太さん舞台降板、椎骨動脈解離で入院…２１日の公演中に身体の不調感じる",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q2xMT21xYjZUUk4tSXZNTW5oNG15R3ZCX1VVc0NxcFBRNnoycHJnMWt6NnNjN0d0dVZsWGFIMVQwYW9GQWpxdlUzS0pUY05Pd05HTWtqN044WWdLRnpxeGJaZnBGUWhoU0hCRQ?oc=5",
-     "pubDate": "2026-12-23T10:58:00Z",
-     "source": "読売新聞",
+     "title": "【続報】京都市立中学校の暴行・暴言問題 保護者説明会で校長謝罪 「説明になってない」怒りの声",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhUWFPQlE1S2I3U0d3dGdMY24yd3pfVHFGSUNSM3M1aXRxOV9CRWhnOVpCMzZZaV9Hb3FJNTNRZjZRcERVVV9zNGZGT2FvbFhZaUVsUXhLdlA?oc=5",
+     "pubDate": "2026-12-23T13:02:00Z",
+     "source": "京都新聞デジタル",
      "summary": ""
     },
     {
@@ -124,94 +187,31 @@
      "summary": ""
     },
     {
-     "title": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fQnA4ZFBqSko4SEFjUHhTOFMwSHAtaGE5R1NUY3hQUk9qZW9NRDQ2NEgyT1YtckpLNU9TLXBPYVJaRWRqcTQzNXBUNkFsZElGMlRqcmVsVHFYTHpBTnln?oc=5",
-     "pubDate": "2026-12-23T10:02:27Z",
-     "source": "NHKニュース",
+     "title": "クリント・イーストウッドさんを偲んで「荒野の用心棒」マカロニ・ウェスタンの金字塔 4K復元版、日本初放送！",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jSUdYWnFBRnVmR25ZaTJUaGxldXJRSGlZLU5iVWlhU0ZxaEJ5VFVCcVdnbFpORzljY0tfWUlSMTEtdDFfV0s2S3h6OHRsS0VHU3lWXzVaU3pfamJDaEREckVLdmRiQQ?oc=5",
+     "pubDate": "2026-12-23T08:11:19Z",
+     "source": "テレビ東京",
      "summary": ""
     },
     {
-     "title": "注目対決は土浦日大が勝利…福岡第一は第4Qに失速、ウインターカップ初戦敗退",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9obG1TaXhfaTlSbUdSLUQ1bUowM29VNzNCLWdCRUUtWnBIYmgybU1PX2xlbWZ4UVhocWFoWm1NLWphZlgzdkc2UGVSVDlOU1lwNHMzRzlUVVA2dC0tRk50aTAweUVWVEVi?oc=5",
-     "pubDate": "2026-12-23T09:08:18Z",
-     "source": "バスケットボールキング",
+     "title": "なぜ有馬記念にはファン投票がある？ 野球殿堂にも入った「有馬さん」を京大博士が解説",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FR0VsQjdnUlFFc2N3WlgyME1OWjRTbVJ0MmdJSWdoRXNma0tEcndKVHdWM3Z2VEQ1QzEwQ3RQT0l4cm9ja0R5R2NUcUpJU1o5clVMUUl6Q3lwWmowcXc0?oc=5",
+     "pubDate": "2026-12-23T08:00:00Z",
+     "source": "netkeiba",
      "summary": ""
     },
     {
-     "title": "「系外惑星の直接撮影」へ前進 NASAローマン望遠鏡、主星の光を1000万分の1に減らすことに成功",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBadG5FVnI2M0RaSVJ2cG5kc1JlR3h0bnFkUjcyQ2VwUUlhSUtUTnBvZVp0QmI4T0M0N3MwdUJ1OHhKSWRjN1RJcHF5SnJYRER4dmc?oc=5",
-     "pubDate": "2026-12-23T07:52:00Z",
-     "source": "CNET Japan",
+     "title": "Meta「Muse」日本で本格展開 TimeTree・freee・アソビュー!など連携",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81ZThpWTg4WUZfOWhsUTBrNmd2NXpGM3I0eWMwX1l3LXF3MnEwR1RiUU40aHBPOVpwNVBYNmpQLWlZMmlUQjI0YmZUVXlhU09HVm84NV9zbUNoNG1zV3ZCNHBmdjM?oc=5",
+     "pubDate": "2026-12-23T07:12:31Z",
+     "source": "Impress Watch",
      "summary": ""
     },
     {
-     "title": "【箱根駅伝】青山学院大のゲームチェンジャーは石川浩輝！ Ｓクラスの選手がいないなか山下りの６区がカギを握る理由 (3ページ目)",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXo4cERwM1BsdG5SdEc3TVhodGcwdG1lNU44d3BYck1NSFUtc29TYzBYZm1DUGxNU3o1SmdOQ01zel9XaGdvZWh1U19LelJkZzVQbVZpR1VUU29MWXQ4LWxhT0loUW1QOG5MSlFXbDBOcVVqYWRqcG1rZFp3OEtWa0dIdXpFdFdu?oc=5",
-     "pubDate": "2026-12-23T07:45:00Z",
-     "source": "webスポルティーバ",
-     "summary": ""
-    },
-    {
-     "title": "クリント・イーストウッドさん死去、９６歳 「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpZG9wRlhRcTduSkttYlZxSTdxVDBDejBoWWU4QllaZExfVUZNaVh5SHZCb3RRMlg0ZDZ6bldSWVpjRWpJZ1JQcHFubUVQX2lQNkNkX1lOdkNRMk9yVVlaUE9JVQ?oc=5",
-     "pubDate": "2026-12-23T03:23:00Z",
-     "source": "時事ドットコム",
-     "summary": ""
-    },
-    {
-     "title": "小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および 「Science Advances」論文掲載",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tT2k1YmVERHRMR2JidmFoeFQtZ0M2anNxTl90M1RpVm1kempZeDJjcmpPN1BmdTg0SlVpZENuZHFDZlN4bHhFQWY2TnUwU0Ft?oc=5",
-     "pubDate": "2026-12-23T02:53:48Z",
-     "source": "水戸経済新聞",
-     "summary": ""
-    },
-    {
-     "title": "滋賀県、週末26日から「雪」の予想 年末にかけ大雪の可能性、交通障害など注意を",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VamZjU3RiTGRCVFgzUi0zdGxhWW9DeEZqcGhIQm5BcXk4aEF5b3ZEQlpQU3lxdDI1aDBoc2NpNHpNYkZ4dTI4SS05blIxU21NN1Rmbm81WUQ?oc=5",
-     "pubDate": "2026-12-23T02:40:00Z",
-     "source": "京都新聞デジタル",
-     "summary": ""
-    },
-    {
-     "title": "トランプ氏がアイゼンコット氏と初の対面会談、イラン核武装阻止で一致…再攻撃「直近の計画は一切ない」",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvNkxpRUdsRW12V3ZicjF4UU1xOUdxU055SkJ5LV9tZWpqbG5QTE8xRTl2Tlk2UnZsdGNScUhHVm5YREtkakpCQ0lzZGFrNVo2eXBOdE9DTEJ5cHBVQ0FrZlhB?oc=5",
-     "pubDate": "2026-12-23T02:29:00Z",
-     "source": "読売新聞",
-     "summary": ""
-    },
-    {
-     "title": "保護シートやフィルムはNG！ iPhone Duoを保護する方法をまとめたサポート文書が公開【やじうまWatch】",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EOHAzRkthdzVQOFFmZC0xeEc2SWJERlFXbnJySEFuRlV5QkdUaDRXTXpQNlFYajRiMWpZaElmZDJpZElfcjc5YXJHTURjakEtQzhJdmZTWEdJTEVVakloeW41dzhvMEVSekxLdWZ4cw?oc=5",
-     "pubDate": "2026-12-23T01:28:22Z",
-     "source": "INTERNET Watch",
-     "summary": ""
-    },
-    {
-     "title": "日本語Siri AI対応でHomePodとApple TV 4Kがどう変わる!? 便利になること・気をつけたいこと",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nZ2EtNmtjLWdPUHhWa3hOdEsxbWhLV2FVTTBxcjh5ZmJkZVpTaEN0czVVbWphZ3pJU3V5X3Vod3VHc3JPOGVHZWJQQUUxZXU4ZjRlRA?oc=5",
-     "pubDate": "2026-12-23T01:00:00Z",
-     "source": "ASCII.jp",
-     "summary": ""
-    },
-    {
-     "title": "自民福岡県議団「5人組」去る 松尾、秋田氏が辞職 原口、松本氏は離団",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BU2puX0h6VkNtQjdjOWFMdWFXdzdRcHVFcTF0NmxGOHlEaU04YXhsdkxWcnVYM05yRkVjMHJTb3VIM3V0TnEtaU03T1UyazdrTnVHLThB?oc=5",
-     "pubDate": "2026-12-22T21:00:00Z",
-     "source": "西日本新聞me",
-     "summary": ""
-    },
-    {
-     "title": "イラン、イラクでの自国民殺害に報復警告 米が攻撃との報道（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nalFvbV9HRk5oWXUxal9fbGxnYTNHcUoxNjByak1OWFAzbFk0U2E3VFV6dWgxY2U0RElsWG5jTE5jX0JraHJHdGZsdWIxY3pMWmFnWEtnSE1zQ3ltZDliM0ZLUDRUVFF2enRIa1dRS1NzYVZnUDd3TEwzNUdENkU?oc=5",
-     "pubDate": "2026-12-22T14:41:11Z",
-     "source": "Yahoo!ニュース",
-     "summary": ""
-    },
-    {
-     "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wU0Z4ZWxOaFVOa3FaVGxvR2cxQnNSWWZBUWYyMEpNaHlYWFBmM05XZTZGNVJCMW5oQUlQYk1HSmdDYVlHd2pLbDd5TURDM25RQlM1dThoaWl5Y1d1eDVJ?oc=5",
-     "pubDate": "2026-12-22T13:24:02Z",
-     "source": "NHKニュース",
+     "title": "トランプ氏、米赤十字社本部を自身の財団に売却すると発表 ホワイトハウス拡張のためと",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzM2hLZlJnWnI2bnpQZzhjOUY4a3BDd25fQ1ZUWkZQOFRHRmV1dDNpVVh3TC1pX0FXbWhhUjV6SEZneW1lamNLNVJ1Sm9tR21sTmQwZDdPZHYtV1JEYzhMMtIBZkFVX3lxTFAtbUQyazM4cWNZX2F1c2ZBSmtJV1I2RmQ3NC16WTdIcHN3TVphZWJiaVJrZDVzNzZzN0dpWG1nTUlPbEo0Q0Y2WW9kTWtGaVUzeFZPMmpHTHEyRndrQlgzcFBvVjNrQQ?oc=5",
+     "pubDate": "2026-12-23T02:52:26Z",
+     "source": "BBC",
      "summary": ""
     }
    ]
@@ -365,102 +365,88 @@
    "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
    "items": [
     {
+     "title": "[ITmedia News] Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+     "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+     "pubDate": "2026-12-24T00:23:21Z",
+     "source": "",
+     "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信…"
+    },
+    {
+     "title": "[ITmedia News] “生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+     "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "",
+     "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+    },
+    {
+     "title": "[ITmedia エンタープライズ] フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "",
+     "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立…"
+    },
+    {
+     "title": "[ITmedia エンタープライズ] フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "",
+     "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
+    },
+    {
+     "title": "[ITmedia エンタープライズ] 重大障害が起きるまで予算は付かない？ AI予算「開発偏重」と運用改善の壁",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news075.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "大企業のAI関連予算は開発や導入に偏っていると、予算に関与する担当者の約7割が認識している。運用や障害対応の改善に必要な予算を十分に確保できていない担当者は7割を超えた。確保を阻む理由は何か。"
+    },
+    {
+     "title": "[ITmedia ビジネスオンライン] 「5億円かけた政府AI」はなぜ期待外れか？ 行政DXを阻む“あいまいすぎる法律”",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/24/news004.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "法制度のデジタル化は行政実務の効率化をもたらす一方、法令の曖昧（あいまい）さや構造的な不整合を浮き彫りにする。法制度が抱える課題を整理し、デジタル化が行政裁量や行政と住民の関係にもたらす変化、その可能性とリスクを考察す…"
+    },
+    {
+     "title": "[ITmedia ビジネスオンライン] AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。"
+    },
+    {
+     "title": "[ITmedia ビジネスオンライン] 「50代はAI研修から外しておきました」が招く損失 メルカリ・NECの現場で起こっている変化とは",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/24/news021.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "AIは若手が得意で、シニア層は苦手というイメージがある。しかし、実は部下に仕事を任せてきたシニア層の経験は、AIエージェントの活用でも強みになる。メルカリやNECの事例をもとに、シニアの力を引き出す3つの方法を考える。"
+    },
+    {
+     "title": "[ITmedia エンタープライズ] SAP、顧客担当のボーナスを「AIの利用率」で決める 5万人組織で“成果を売る”狙い",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news016.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "SAPは営業から導入、サポート、パートナーまでを約5万人の新組織にまとめた。製品ではなく「成果」を売るために、何を変えたのか。最高顧客責任者のトーマス・ザウアーエシッヒ氏に、AIの成果の測り方、「SaaSの死」、ヘッド…"
+    },
+    {
+     "title": "[ITmedia ビジネスオンライン] 細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+     "pubDate": "2026-12-23T22:00:00Z",
+     "source": "",
+     "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は…"
+    },
+    {
+     "title": "[ITmedia ビジネスオンライン] いまさら聞けない「AI・半導体関連企業」 アドバンテスト・東京エレ・ソフトバンクG・電機御三家の現況は？",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/24/news017.html",
+     "pubDate": "2026-12-23T20:30:00Z",
+     "source": "",
+     "summary": "2026年のニュースで頻繁に名前が挙がったAI・半導体関連企業。実際はどんなビジネスで、なぜここまで業績が伸びているのでしょうか。いまさら聞けないアドバンテスト、東京エレクトロン、ソフトバンクグループ、電線御三家の特徴…"
+    },
+    {
      "title": "[ITmedia PC USER] MetaのAIエージェント「Muse」は何ができる？ 12月27日まで「六本木ヒルズ」で体験イベントを開催中",
      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/23/news077.html",
      "pubDate": "2026-12-23T09:00:00Z",
      "source": "",
      "summary": "Metaの日本法人が、AIエージェント「Muse」の体験会を六本木ヒルズで開催している。イベントでは空くじなしのJollyグッズの抽選会も実施する。"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] AIが脆弱性を掘り起こす？ CVE年10万件超、即日対応が必要なのは何件だったか",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news036.html",
-     "pubDate": "2026-12-23T02:30:00Z",
-     "source": "",
-     "summary": "2026年に公開された脆弱性は11月末時点で10万件を超え、前年同期の約2.4倍になった。WindowsやGoogle Chromeでも2026年に入って件数が急増している。全てには対応できない中、企業はどの脆弱性から…"
-    },
-    {
-     "title": "[ITmedia News] METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
-     "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-     "pubDate": "2026-12-23T02:16:25Z",
-     "source": "",
-     "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあ…"
-    },
-    {
-     "title": "[ITmedia エグゼクティブ] なぜ、そのAIは「戦力」にならないのか？ 失敗しない採用・育成・評価の設計図",
-     "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004212/",
-     "pubDate": "2026-12-23T01:45:05Z",
-     "source": "",
-     "summary": "AIエージェントの普及に伴い、経営に求められるのは「どのツールを入れるか」ではなく「AI社員をどう採用・育成・評価するか」というマネジメントの視点です。コスト・内的動機づけの欠如・ガバナンスという3つの制約を踏まえた運…"
-    },
-    {
-     "title": "[ITmedia News] OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-     "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-     "pubDate": "2026-12-22T23:39:45Z",
-     "source": "",
-     "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも4…"
-    },
-    {
-     "title": "[ITmedia News] ”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
-     "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
-     "pubDate": "2026-12-22T23:00:00Z",
-     "source": "",
-     "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] 大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
-     "pubDate": "2026-12-22T23:00:00Z",
-     "source": "",
-     "summary": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。"
-    },
-    {
-     "title": "[ITmedia News] Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-     "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-     "pubDate": "2026-12-22T22:01:37Z",
-     "source": "",
-     "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅…"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] PHP2Shell騒動から考えるAI内製サービスのリスク 認証と権限の設計をどう見直す",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news012.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "PHPの脆弱性「PHP2Shell」で本当に慌てたのは、作った人がもういないサイトを抱えた組織でした。生成AIで誰もがサービスを作れる今、同じ構図がより広い範囲で再来しつつあります。認証と権限設計の観点から、情シスが取…"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] AI利用料を削るだけでは、総コストは減らない？ CIOが見るべき「成果1件当たり総原価」",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news070.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "AIの単価が下がっても、利用量の増加や人による確認、補正、手戻りで総コストは膨らみ得る。人月型委託が残る日本企業のIT部門で、CIOは何を測り、どう投資判断すべきか。成果1件当たりの総原価と価値で考える「AI Unit…"
-    },
-    {
-     "title": "[ITmedia ビジネスオンライン] 鴻池運輸、AI導入したら「作業が36％増えた」……そこから「工数21％削減」に逆転できたワケ",
-     "link": "https://www.itmedia.co.jp/business/articles/2612/23/news007.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "システム開発へのAI導入初期に、作業時間が36％も増えてしまう経験をした鴻池運輸。わずか4カ月で21％削減に転じた、AIツールを現場に定着させ成果を出すための教訓とは。"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] 鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機…"
-    },
-    {
-     "title": "[ITmedia ビジネスオンライン] 生成AIが偽サイトへ誘導「6969件」、いったい何が起きている？ 調査で分かった“巧妙な手口”",
-     "link": "https://www.itmedia.co.jp/business/articles/2612/23/news023.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング」（汚染）…"
-    },
-    {
-     "title": "[ITmedia エンタープライズ] ダイキン工業、問い合わせ対応の工数を月75時間削減 翻訳や要約をAIで自動化",
-     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news027.html",
-     "pubDate": "2026-12-22T22:00:00Z",
-     "source": "",
-     "summary": "ダイキン工業の化学事業部が、世界各地から年間約4000件寄せられる問い合わせへの対応に、AI基盤「OCI Enterprise AI」などを導入した。既存システムと連携して翻訳、要約、企業調査を自動化し、業務工数を月間…"
     }
    ]
   },
@@ -468,10 +454,94 @@
    "sourceUrl": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ja&gl=JP&ceid=JP:ja",
    "items": [
     {
+     "title": "【競輪】２４日開催のレースをすべて順延 車両情報システムに不正アクセス（東スポWEB）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNjhoZFRfMHR4Y1Ztb2thQzExSkpaaENEQXYwakNKOTZNbUhDZ0xYRHc5eS1HMHM5eEh4RGFmcVM4eFBoMUdRSERObHNEbUhyYWNsNGE1OE1KWGM3RXM1NGx0MnpWNjFXVnYyY1RVMUFvRzAyRl9DWlk0dzRqcVk?oc=5",
+     "pubDate": "2026-12-24T00:00:35Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "三笘薫、来週の練習から復帰へ…ブライトン指揮官が明言「前向きなニュースだけど…」（サッカーキング）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zaWdlUEl1VzRxOGktcVR6VURIN2ZiVFRKS2ZTZVlPdHpjUHNoejNyMnBTOXFqY1JjZzQwQWZWdTlQa0E2dm0ySFBJU3U0WFVhY2dNYUw2eERlbzFudDdFV21iZmRySjdEdWt3U19XSC14WFk2eDFhZm5aRksxQWM?oc=5",
+     "pubDate": "2026-12-23T23:32:14Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "平昌五輪金ザギトワが現役引退を正式発表「一歩を踏み出すのは難しかった」…秋田犬マサルの近況明かす",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UQnVybWc0Rldpc0Y0OHlHOENHbFdfVWxKZTNZd0k4RFU0bkNid213OWlVRi0zcnR0cUR6a1FhTFZWb1dwVkJ1dXNoaVNKbEVWNzA0V0tlQnZiWGpJRUFOOEQ2S25LTjJlSFA0eg?oc=5",
+     "pubDate": "2026-12-23T23:16:00Z",
+     "source": "読売新聞",
+     "summary": ""
+    },
+    {
+     "title": "「4日間やるのはプロの仕事」松山英樹の2026年ゼロ勝と予選落ちゼロ／インタビュー＜前編＞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16LVFpVW1XT2MzNUtvd1BfTkZRYUlFcFpydEFaMkRpVks4MHliRjlmSWJJNmFOa1o4TTVfakV5LWtWSzNVc0lLd25FdjRNc25kdHg5WkZ5U04yeWFFRmZhcV9HMmE1ZWvSAXtBVV95cUxOS0d2elRTdkN2OTdzVTNpNVZZa1Z0OUowRGZjZlRqLXdvTmNVX05LYUhhaGhrc3lDNHBUVGx1TGtjeW1iUW9SOVVVNEFLTHo4X2xpTFBMRXhXUjVxMGd5ekFPQ1hWYnd5bXFrSU5qMzY5UFlidVdPSTZ2VVE?oc=5",
+     "pubDate": "2026-12-23T23:14:01Z",
+     "source": "GDOゴルフニュース",
+     "summary": ""
+    },
+    {
+     "title": "阪神・大山悠輔「芸人さんやテレビで見る方たちのすごさを感じました」M－1で旋風のちゃんぴおんず日本一おもろい大﨑と対決「秘密のケンミンSHOW極」収録（サンケイスポーツ）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83clpsb3M0eE9GUmloaWU0YVRuSVdhbXZEY0I2Z1RNWEluQWhFYzgya0Q4RHpVM0R5VFJBSURnWkV0djU0Tm1zVlk0aTZTTVoycl9OQmtqRndLekdkSTJ1V05uSFJ6N1dDZFA2Y2QtLW9GRWRYZ28wa2pUVmZwdjQ?oc=5",
+     "pubDate": "2026-12-23T23:05:59Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "大谷翔平にも重なる108年前の言葉「何シーズンも続けられるとは保証できない」…“野球の神様”が二刀流を手放した理由【コラム】（ベースボールチャンネル）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNd0N4Sm5uOXg2WjNRUktYY1k4WjFYVlRwRG10WFRRNGJEODZnOExDMVhrZFU1UmZ0dHVidUxVaXFYbE1CamtaQXF0S3pWOXAxX2hDTU1TRjFKOC0xUkZPSFZ4bVhOclVTeVMwaS15UkMzZ016NnptZ010dFlIRjg?oc=5",
+     "pubDate": "2026-12-23T23:05:46Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "箱根駅伝「僕が絶対に6区やります」 駒沢大、世代交代で芽生えた自覚と「山」への自信（時事通信）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZREFWTHJjWDd5cXFyTWtPU00xcFN1a21rSWJiOXFsVDRsaWxmR2l3SUY1MzBNMjFXX2hZYUFvU3B3d2g2akJYeDVWRElsdS0ybzhHa2FlZXJKRDQ1NFR0LWNCWm1fQjkxYXpndVA3UC02RmVHd0NUblp2Y2s2LWM?oc=5",
+     "pubDate": "2026-12-23T22:59:15Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
      "title": "【KEIRINグランプリ2026予想】過去20年間で万車券18回、1番人気決着はわずか1回！ 波乱の歴史と“出目の都市伝説”から導く勝負の6点とは!? | 競輪ニュース - netkeirin（ネットケイリン）",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtbUMyWjF4UnNFaDhpWm1DMTY0Y0lOT1hNN3NkS2ZnVE1TYTBCMm9EU2dQRWlNZW5JeWhJTUI0UDlJVWhEZEhQMzJmQzduVk12ZXpHNkZsUFJ2VVhRMEl0eWVsdWVMcHhkeFHSAW9BVV95cUxQS0M1NjJwUl9BTGdSQnh5UF9nWDlwUG5WOHV0b25ybFBUVjlTS0piM245OEo3RWhsM1FoRExhNUszYW5HZGZvT3h5b2tjVFRtbGd6RkhMWDE0cUxTU1dkaUZnaGNzQ1hUWmtqdEJSRUk?oc=5",
-     "pubDate": "2026-12-23T19:45:34Z",
+     "pubDate": "2026-12-23T22:52:01Z",
      "source": "netkeirin",
+     "summary": ""
+    },
+    {
+     "title": "前人未到の1000得点まであと『8』！ C・ロナウド、通算992点目のゴールでサウジ・スーパー杯優勝に貢献（サッカーキング）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Q1ZhQUhaNWFaTXNRd3o0bFctLVR4em1qeUN6MGhhTzNZZDJIeHBVOW5ZTC04dGUwN3VEQWRhSGRaQ1p2cG5VX0xzaTdTc1ktSWFxWGJiaVlDYy00eHB6cEtXNHRVVVhjRkNSQUxJX0g3WDlBOWpmamFDWDMwOGs?oc=5",
+     "pubDate": "2026-12-23T22:43:34Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "日本ハム ドラフト同期で伊藤大海を送別 ８人全員の笑顔に「泣けます」「素敵な同期」今川が惜別「一緒に野球がやれて幸せでした」（デイリースポーツ）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UTHJmaXJLbEQ2N3lrRG0tZEdlSnRtVDhnbHV2YW4tR3MwaTBBTklVTEMybHZ5bkM2VlRVR1ZQLXhvREhJWTZJaXJiTFRjMFYtSzJqN2s0RmlRUENfSmVLa2VZZFpmdzVnTTlYZXdVR1pTMGZlYVd6aHcyM1Y0WVk?oc=5",
+     "pubDate": "2026-12-23T22:24:22Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "【サッカー天皇杯】ベスト4でそろう 唯一J2の横浜FCが横浜FM下して初の4強入り 柏が前回王者の町田に4発圧倒",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdWxKUExfYWFJQzVkd09MQkNvTXdPMDhhWG1PZlZpZUJzanpLcjhqMi1nbUxsTU9ydno4cnN1R1gwb2JIM1loci14VUk3RF9yT1Y5ckRRdGFSeWNMektRa0J6cm4yQkNkN2ZzMUw1ZFhTdEkxVC1hWm5rbkhZUlE?oc=5",
+     "pubDate": "2026-12-23T21:01:00Z",
+     "source": "Yahoo!ニュース",
+     "summary": ""
+    },
+    {
+     "title": "【巨人】阿部慎之助前監督が編成部門で球団復帰へ 新設の「エクゼクティブディレクター」に就任",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aaHpVUUFKdjNodENvSWlvTGxxZkx0bEZmamZNYWREMFNKaWFfRTcyQ3lKOWZVRzF3WE9raVFuN3ROX0JTSDc0bjJWVC0xWktEWWJVZzN2czlxa015aGhBX2dsQXROR3JVN1dQa3gtMy3SAXhBVV95cUxPSVZ5UWtXUlFBQUZNVGVwaTJ6SnRHZDRWdGI3ek9paHlOX3lUNC1RanBzckNVSERUVEs4Q1AzNVpWMVA3TURWU0dTYXFlU3RLZTNLWk9aVW5uTl9CdXk4NUhfYVE3UkJnTzZmLXdmdHhWOTRzQndGYzE?oc=5",
+     "pubDate": "2026-12-23T20:00:00Z",
+     "source": "日刊スポーツ",
+     "summary": ""
+    },
+    {
+     "title": "ナイキ、NBAスターと生涯契約を解除 業績低迷で経費削減狙いも",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IN2RXX1hwU25NTjFaRmFSeGlPVGhkQzNxeXJteFlIMUg1QXdtLVVWOG40dWdxOEdFV3JPQ21LeGJaZW12OWJmYmh6WlZpUldTQ3ZEQXIxOHpuY0ZZc0tIX3NVU3pvb0dTY2Y4VA?oc=5",
+     "pubDate": "2026-12-23T19:09:45Z",
+     "source": "日本経済新聞",
      "summary": ""
     },
     {
@@ -482,24 +552,17 @@
      "summary": ""
     },
     {
-     "title": "「正直なところ、非常に難しい」ルイス・エンリケ監督、将来的な古巣バルサ復帰の可能性に言及（サッカーキング）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zN0wzSUNwTjVIUVlwMV9FdTlfU3A5NHlpM2FjTm5CZGZDbDV2cUtydmlsNklFSXE4TGI2VkgxQnJCdmJ6TlNoU21rUFc0MHdTbGJnVlp4emZPSnZPcmp0a1d0S1Jrem5oNW5rQlRrX3dCNi1JeEdSRlNYX3hVQ3M?oc=5",
-     "pubDate": "2026-12-23T14:59:20Z",
-     "source": "Yahoo!ニュース",
+     "title": "【還暦プロレス】２代目タイガーマスク 参戦決定 川田利明「昔の２代目を思い出していただけたら」",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YLUk0cGVJTmZ1OGU1MUd2MFAwS2dPMUE2Wnotb3lqR0F5TWNNWGsydG5NSWNTV3V3aWluVWhrUVZPdWdsOFl0RWp5ZHZqZ0dfVkNFa3FJSWRORGtU?oc=5",
+     "pubDate": "2026-12-23T14:27:00Z",
+     "source": "東スポWEB",
      "summary": ""
     },
     {
-     "title": "ザギトワさん現役引退発表 フィギュア、18年五輪金 秋田犬「マサル」は元気",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tU1BkV01uemtNX0JlMWhNV2gtQWZCX1huZ2Y0b0VhSUw2RjdkcVJ1YVJuU3dLZXBsY05kUDFocXBYcnRDd1FRbjduUUxyU1Jzd0pkeEJnaGQxbFlRdGRCLWhSVnYxcU8yMm0wTDRWdG1vMHI5SHc?oc=5",
-     "pubDate": "2026-12-23T14:38:25Z",
-     "source": "産経ニュース",
-     "summary": ""
-    },
-    {
-     "title": "「絶対に負けたくない」町田破った柏FW藤尾翔太、天皇杯“個人連覇”へ「狙うしかない」（ゲキサカ）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVF82VW1YWWhnOG41MloySHdQU0QyMFNDcnRoQzhYczVXVTduXzA1ZGhORzVZRW9BMmFzeXNybURMLUZ4NTZJRlZ0N1ZKTUtxa1JESFc4LXVCQ1RGX0RjUzZ5RlFIUDVDYUJlYzY1LUh3aDI1M1VyQllRSGpUV28?oc=5",
-     "pubDate": "2026-12-23T14:19:01Z",
-     "source": "Yahoo!ニュース",
+     "title": "鬼木達監督「天皇杯、このカップ戦は優勝以外は何も残らないとみんな思っている。そういう気持ちで次のゲームに向かいたい」／【コメント】天皇杯準々決勝 鹿島対清水",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54V21hbFpHXy03cGFBWkZTVGhuajhUajNDaUs5dUZBUEVXMmt4ckViQ3JNSHczdUgzc0ZJMzZDY1JEQmM5aVZNYjI0X1lZeTFWVXFCQTRvR2NaVFJxRHNCNQ?oc=5",
+     "pubDate": "2026-12-23T14:02:45Z",
+     "source": "タグマ！",
      "summary": ""
     },
     {
@@ -517,10 +580,10 @@
      "summary": ""
     },
     {
-     "title": "レオ・セアラが1G1A!! 終盤にCB2枚投入で逃げ切り図った鹿島、清水下して4大会ぶり天皇杯ベスト4進出!!",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wODZTNG01WXozY1Y0SWZqQ1BoODdSMWxLSEZ5SzB3RElYRmFpUTR5RTB3MnVtWWRTa1ZLSnVQRXhSZFNNQWVWel9hMzFJZGhIX0RnRjlONTZHRWZtWHNYSWpsVUlQcENGQzl6QWJrQl9QMGM?oc=5",
-     "pubDate": "2026-12-23T11:51:00Z",
-     "source": "ゲキサカ",
+     "title": "ロサンゼルス五輪 4競技の予選 代々木エリアで集約開催へ",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XN1RuejEtVU1LTnRCMlh2RUhrZ3I1eWE2bWg2MVNRTWdMalhqSnJnMlpjR2N3TVo5cHVrcXp5dkJfTW9hS2xoNmw4dFNTblFqOVFXMUtSaVY2ODMzOEtn?oc=5",
+     "pubDate": "2026-12-23T13:00:00Z",
+     "source": "NHKニュース",
      "summary": ""
     },
     {
@@ -529,89 +592,54 @@
      "pubDate": "2026-12-23T11:31:41Z",
      "source": "日刊スポーツ",
      "summary": ""
-    },
-    {
-     "title": "【有馬記念・調教採点】栗東の一番手評価はバステール！ しまいの伸びが目を引いたレガレイラ",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKZThlQ3piOHN5Yi04Y2JaZl8tNUk0eTF3dUlLRkMzdWpXUzUyb0U2cDBOSk0xQ1JDMWpzc1huTWE4Y2hRQmY2dUVmNWVRQQ?oc=5",
-     "pubDate": "2026-12-23T11:15:00Z",
-     "source": "東スポ競馬",
-     "summary": ""
-    },
-    {
-     "title": "【動画】3種類のユニフォームで4戦連発！ 上田綺世のゴール集をリール公式が公開「得点パターンが多彩」「動き出しが秀逸」",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd3cwb29XREhQdmQ5Z1Y5emdQLWtXekdxcUNUc0N3TzgtanFpa2RMeE55TTdpdi0wVFFZQ3d5ejhiTnJhTVlNU2hVUmhVSmQyZkZJdlJ1MFBIWXFZWWk3Ti1YMHFRRnRjeXpuQTdjUk5GSmNwakRPZktjT014NEVBU0QxMEpmMXBoemRlbWV3V2w0aGxBQS1XWUd1MUM5Q2Z6Z2JJdGYwSXBfSFk?oc=5",
-     "pubDate": "2026-12-23T11:14:12Z",
-     "source": "Sporting News JP",
-     "summary": ""
-    },
-    {
-     "title": "住之江クイーンズクライマックス ただ1人初出場の小芦るり華！",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KRUhKeFpKQzUweHQxZ2l3SVF3WnJwOVpHcUhLZVNLZ3h6UlVSR3gzckc5NlM0RFpCWDdkNHBHWlZjSXdscUNycWJuTWFkTzAzZUFDWGV0akwyb3lvV2ZETDJrclBrcVR0Zmx2TFVtOU5FbUE?oc=5",
-     "pubDate": "2026-12-23T11:00:00Z",
-     "source": "スポーツナビ",
-     "summary": ""
-    },
-    {
-     "title": "元関脇琴ヶ梅死去、６３歳…北勝海・小錦・寺尾らと「花のサンパチ組」",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WQ3ZwaGFrVlBLYy1zVUpFWkxmclZRT0Z3RGJDTHhZVHZmR29MYkpwd0o5WWNRZERhR0pwZUVrdG1FLVZEeVFXMXJ0N0kxQXZwU1BKSnpyZE1ualBuR2NwRkkwUkFoZw?oc=5",
-     "pubDate": "2026-12-23T10:55:00Z",
-     "source": "読売新聞",
-     "summary": ""
-    },
-    {
-     "title": "【速報】スポーツの八百長防止で新法成立",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IbXRpTUFGdEh3OUVKZjMycWlYak9rZEtXenl1RE05ZmdwR1dqVmpjOTdHR0hERUVYb0lvQVl3OEhvdHY0bmJtOFhpTQ?oc=5",
-     "pubDate": "2026-12-23T10:07:50Z",
-     "source": "47NEWS",
-     "summary": ""
-    },
-    {
-     "title": "相撲未経験の16歳が伊勢ケ浜部屋に入門「親に恩返ししたい」師匠も「いい男に育ててあげたい」",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uUkZyUnVtNkd3bWthbERwdFBTRlJaX1JKbkdzbk5XQVlpMnBPUUY5SlpzWGp4OC1walBiTHBJam4zMXdUcWpSUmRMVFdEQ09XbGZWZDVGeGZrQmhsd3Q0QkV1MVRPOWRlM0hyTHktYm5nWW560gF8QVVfeXFMTVBHUVlPM2VPYklnY3BZajloU1lvMk1WRF9ZMV9uUGVnUi1FZ0VzMXF3TlZKUEpmY1U5ekhFZWVpSW84YXZ6ZUFjZ1Q3UU44aUJGcU1SdEVXcEZmeGlGMEhPUDF3cE1tYXpDeEYzME1ReDZMMW9fdVhzdFVnNQ?oc=5",
-     "pubDate": "2026-12-23T10:03:26Z",
-     "source": "日刊スポーツ",
-     "summary": ""
-    },
-    {
-     "title": "素直に笑顔に幸せに：友野一希「今季やめるつもりはない」 14度目の全日本への覚悟",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aTmhUWkxUZDVJUkJ5VDIwVjNlMVZQOWFNdEduQUx0a0xiUU10UkNual9rZzhWWWhFaVM4d2I3MnVPWE9KOGFmRWdDeTEtUUlWZVJ2YjhrWk5fQlVsZ0V2UGFFYVIzd3Zv?oc=5",
-     "pubDate": "2026-12-23T10:00:00Z",
-     "source": "毎日新聞",
-     "summary": ""
-    },
-    {
-     "title": "日本一になった3日前からスタメン総入れ替え、中3の2人が先発した神戸が零封負け…プレミア勢14チーム中5チームが初戦で姿消す",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsVUV6UGNKekUtZXcyVkpJZFk0S3NYUWppN3UwQkE2blF4MGlsSHFXZlNOb0szY1A2dU1tek5EQWhnT1dFajNkb0V6ZHRqMHF6UVduMHBSMEtFT0NKeGFxejFwS2p0RmotUnRYcW52Vjg?oc=5",
-     "pubDate": "2026-12-23T09:31:00Z",
-     "source": "ゲキサカ",
-     "summary": ""
-    },
-    {
-     "title": "【テキスト実況】決戦！サンフレ 天皇杯準々決勝・G大阪戦 4強入りは？",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xSTNTRnd1Q2hDcXM1cGlRYjlWMENtWFBWdUxLcGdBa2R0QUZSMzU2MElNSXNMbFFNZEhLZ2F4WUI1c0hTOUV4MjhvSXNhLXFteUI5QkNGdW9qUQ?oc=5",
-     "pubDate": "2026-12-23T09:30:00Z",
-     "source": "中国新聞デジタル",
-     "summary": ""
-    },
-    {
-     "title": "注目対決は土浦日大が勝利…福岡第一は第4Qに失速、ウインターカップ初戦敗退",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9obG1TaXhfaTlSbUdSLUQ1bUowM29VNzNCLWdCRUUtWnBIYmgybU1PX2xlbWZ4UVhocWFoWm1NLWphZlgzdkc2UGVSVDlOU1lwNHMzRzlUVVA2dC0tRk50aTAweUVWVEVi?oc=5",
-     "pubDate": "2026-12-23T09:08:18Z",
-     "source": "バスケットボールキング",
-     "summary": ""
-    },
-    {
-     "title": "大勢選手が契約更改",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5MEdpWElQc0dGMjV6S1pIYTRkcFhsWGRsN2FMX3drbUIxeGRWV1hYRTRxNGp1dDJsSWRnNFhScTJ4NjRRUWFLYw?oc=5",
-     "pubDate": "2026-12-23T09:04:21Z",
-     "source": "読売巨人軍公式サイト",
-     "summary": ""
     }
    ]
   },
   "gadget": {
    "sourceUrl": "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf",
    "items": [
+    {
+     "title": "【本日みつけたお買い得品】32GBメモリ/1TB SSDのCore i9搭載ミニPCが約1万5千円オフ",
+     "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167507.html",
+     "pubDate": "2026-12-24T00:14:27Z",
+     "source": "",
+     "summary": "Amazonにおいて、MINISFORUMのミニPC「M1-1390」が 10%引きクーポンで、1万5,111円引きの13万5,999円 にて購入可能となっている。"
+    },
+    {
+     "title": "Strataが「Muse-Glimmer 1.5 30B」対応。最適化した量子化版も",
+     "link": "https://pc.watch.impress.co.jp/docs/news/2167475.html",
+     "pubDate": "2026-12-23T21:24:00Z",
+     "source": "",
+     "summary": "12月22日に公開されたローカルAIアプリ「Strata 0.2.38」にて、MetaのマルチモーダルAIモデル「Muse-Glimmer 1.5 30B」がサポートされた。あわせて、Strata向けに最適化された量子…"
+    },
+    {
+     "title": "自分のローカルAIエージェントにiPhoneからアクセス。「Bionic for iOS」公開",
+     "link": "https://pc.watch.impress.co.jp/docs/news/2167500.html",
+     "pubDate": "2026-12-23T21:17:00Z",
+     "source": "",
+     "summary": "LM Studioは12月22日、iPhone/iPad向けアプリ「Bionic for iOS」を公開した。遠隔地のコンピュータで動くAIエージェントの操作や、クラウド/ローカルモデルとのチャットに対応する。"
+    },
+    {
+     "title": "【福田昭のセミコン業界最前線】ムーアの法則は引退か、再発明か？2027年6月に京都のVLSIシンポジウムで討論",
+     "link": "https://pc.watch.impress.co.jp/docs/column/semicon/2167396.html",
+     "pubDate": "2026-12-23T21:12:00Z",
+     "source": "",
+     "summary": ""
+    },
+    {
+     "title": "【AIこんな感じで使ってます】AIデータ基盤エンジニアはAIをこう使っている",
+     "link": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2167383.html",
+     "pubDate": "2026-12-23T21:04:00Z",
+     "source": "",
+     "summary": "我が名はぴーたん。AI導入の最前線で、今日も元気に火消し役をしている。しかし火消しばかりしていると思いきや、我が家の家計こそが火の車だ。なぜなら去年(2025年)は会社を辞めて無職となり、データ分析専門書の翻訳に没頭し…"
+    },
+    {
+     "title": "ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」",
+     "link": "https://pc.watch.impress.co.jp/docs/news/2167501.html",
+     "pubDate": "2026-12-23T21:00:00Z",
+     "source": "",
+     "summary": "※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日…"
+    },
     {
      "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
      "link": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
@@ -709,48 +737,6 @@
      "pubDate": "2026-12-22T21:21:00Z",
      "source": "",
      "summary": "INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。直販価格は4万7,800円。"
-    },
-    {
-     "title": "【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
-     "link": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
-     "pubDate": "2026-12-22T21:14:00Z",
-     "source": "",
-     "summary": "天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。CPUには、Eコアのみで8コア/8スレッドを構成す…"
-    },
-    {
-     "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
-     "link": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
-     "pubDate": "2026-12-22T21:11:00Z",
-     "source": "",
-     "summary": "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。"
-    },
-    {
-     "title": "【大原雄介の半導体業界こぼれ話】抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？",
-     "link": "https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html",
-     "pubDate": "2026-12-22T21:03:00Z",
-     "source": "",
-     "summary": "筆者執筆のDRAM/フラッシュ価格動向周りの話は別記事でご紹介したし、その中でNVIDIAのちょっとした動向にも触れたので、その辺の話は今回のコラムで全部割愛したい。またAMDは11月18日に、Intelは12月2日に…"
-    },
-    {
-     "title": "【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア",
-     "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html",
-     "pubDate": "2026-12-22T16:30:13Z",
-     "source": "",
-     "summary": "Amazonにおいて、LiberNovoのオフィスチェアがタイムセール中。8枚のフレキシブルパネルを背もたれに搭載する「Omni Pro AirFlow」は 直近価格から2万9,559円引きの16万7,200円 で購入…"
-    },
-    {
-     "title": "【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ",
-     "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html",
-     "pubDate": "2026-12-22T16:17:06Z",
-     "source": "",
-     "summary": "Amazonにて電源タップがタイムセール中。Amazonベーシック製で、コンセント4口、USB Type-C 2基、USB Type-Aを搭載した「ASPD-20UXC-D00」は 12月14日付近の価格から674円引…"
-    },
-    {
-     "title": "チップ設計もこなす「GPT-Ada」、一部の企業など向けに提供",
-     "link": "https://pc.watch.impress.co.jp/docs/news/2167006.html",
-     "pubDate": "2026-12-22T09:47:41Z",
-     "source": "",
-     "summary": "OpenAIの新モデル「GPT-Ada」は、仕様書に基づいてRISC-V CPUコアをゼロから設計することもできるという。OpenAIは12月21日、企業や研究機関の課題解決を支援する新プログラム「OpenAI Voy…"
     }
    ]
   },
@@ -758,142 +744,142 @@
    "sourceUrl": "https://news.google.com/rss/search?q=%E6%9D%B1%E4%BA%AC%E6%A0%AA%E5%BC%8F%E5%B8%82%E5%A0%B4%20OR%20%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87%20OR%20%E5%86%86%E7%9B%B8%E5%A0%B4%20OR%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E6%A0%AA%E5%BC%8F%E5%B8%82%E5%A0%B4&hl=ja&gl=JP&ceid=JP:ja",
    "items": [
     {
-     "title": "ＮＹ各市場 ５時台 ダウ平均は２３２ドル高 シカゴ日経平均先物は６万８５５円",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fSXlnN3E0amUwTUZaeVVlak9FUkdJWEsxeVdyYmhNblNHYVg5QkZEYldRQnExc0lwQmNRb2RGZHk3MFhLU0JHTw?oc=5",
-     "pubDate": "2026-12-23T20:02:08Z",
-     "source": "みんかぶ FX/為替",
-     "summary": ""
-    },
-    {
-     "title": "米11月コアPCE3.4%で予想上回る…NY株式市場は反発スタート",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ITmxoc21LX3lldVVaWC1hZDJaYUtlRHl4dHdfVEtmY0RxbDI1U2hoeXJrLXE1REg5SlJtcmh4cUNvOVdrYW55X0dwYk1hdkJ6WEtrazNwWWQ1aXFFYTE0eFgyODMtbEdVOVhiZU5TTjV5elds?oc=5",
-     "pubDate": "2026-12-23T15:55:00Z",
-     "source": "BigGo ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "【テクニカル】日経平均株価テクニカル分析－直近高値を前に揺り戻しが続く",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UQk1NaFpPMzhrbExYUkxUYXgzSVVlZ2dhUVVJWk1qdTlfVlpHSW1rbHd3OWFBVzFWX09BdGJacWc0a0NxMGtFTEtnUm14T1c2MzBDWEZLaGtSM19MQ3RCeFhiTQ?oc=5",
-     "pubDate": "2026-12-23T15:50:54Z",
-     "source": "外為どっとコム",
-     "summary": ""
-    },
-    {
-     "title": "ＮＹ株、反発して始まる",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HVk5lNzc2dEJhTDV2bkhERDJ2WE5hNHhkQ3JFNE5aVzh0NEVUa01ZZTJZZFBUU0JJNnpOSkU2LXFtMmNfSzMyaGl2MmtfaFdZQlU5Yw?oc=5",
-     "pubDate": "2026-12-23T15:00:33Z",
-     "source": "中日新聞Web",
-     "summary": ""
-    },
-    {
-     "title": "円相場、161円台後半で小動き 米長期金利5%台がドル下支え",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbXlCZWZxOWhsdUR6NGo3VS1CcEtyYWtFdEZmdjEzQTdyTmZ6WmtqTVBVVnVMSFNqRnM0RjFld2E3ZVdEN1JiNXVabzFiemZ1Z1h2NzdPd0FnN0tQMGM0QmxQOW5lZG9mX1B1dk5qdFhOODlL?oc=5",
-     "pubDate": "2026-12-23T13:35:00Z",
-     "source": "BigGo ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "【見通し】NY株見通し－米11月PCE価格指数に注目",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWWGpGeENEZUhQOHhWWmQ3SFZyLUdSNGMxaWIyRjRRNi1zeUJpZEdPbXZfVHVvWXVMSEZjQVJxSE1jZ3V3LWdmNWpIY1ZqRUdwNzRVcVBZdUluTmZLV0hfaXJzUQ?oc=5",
-     "pubDate": "2026-12-23T11:55:00Z",
-     "source": "外為どっとコム",
-     "summary": ""
-    },
-    {
-     "title": "2027年の円相場見通し、回復を巡りウォッチャーの見解が分かれる",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14NUFMd3NPa1VSbDJqY0FwMHgtNDdtQ3NOUm5meGh0TDRaNjh5UWY3LUx0QXhpTW92MndGcnY4QThrb1otbTJhVk5RdDRvNVZYbHo3N00ySlRvVWs1cnB5RGdqeUxVc1cxbXJ2NWROSS1XZU9F?oc=5",
-     "pubDate": "2026-12-23T09:16:00Z",
-     "source": "TBS NEWS DIG",
-     "summary": ""
-    },
-    {
-     "title": "日経平均テクニカル： 大幅続落、終値5日線割れ(フィスコ)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanBLcnFQbDAyZTJHX2pqUGRBbExXaVNQUVVJT1NfX0RpSTZlbUNjam1jSm12WmhqVEdJcVJRUWNRY3FnVXRiRjhYMTZBVDFzN2syOXBzM0VVU1I3WmdhWFZrR2xWb1lGeU9vOG9xbHp6b0F0NWhKeFJNVjhza3FDWWJBTWJ4VkU?oc=5",
-     "pubDate": "2026-12-23T09:15:00Z",
+     "title": "日経平均は490円高でスタート、日産自やイビデンなどが上昇／寄り付き概況(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWtKY21ZdEk4QmYwMVRzWkROTlZ3cUhtLU0tXzVkN21xWFVCSTJ4M0lKc0pIbXhCWWpNaW5QYm1LOHUwVVozRnBhRzNqS1hyN3ZCYTNmOHNzWjRMd1JDRFluVVdrMmRKRUliUWhBR3hLZ0lTT0wwdXBFMHFQSVRabk15SHpqdWc?oc=5",
+     "pubDate": "2026-12-24T00:35:33Z",
      "source": "Yahoo!ファイナンス",
      "summary": ""
     },
     {
-     "title": "円相場 小幅な値動き 23日夜の米経済指標公表で様子見",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oQ3FhXzl0WWhNbU1DZ2VJQmpEQk16UGh1X3lWcmpwWUFTNUx1UmktQjg0RmlfZlBGTW5Ka3dQeHZ0N2tGYUk2eUJLTkJoWGppYmR2QTR4MXVqQ0VGbU5z?oc=5",
-     "pubDate": "2026-12-23T09:11:05Z",
-     "source": "NHKニュース",
-     "summary": ""
-    },
-    {
-     "title": "日経平均続落 世界の半導体需要、米輸出規制法案で「圧縮」の不安【日経CNBC/きょうのポイント、明日のヒント】",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ULWpraGxIQ0NXWTlzZVppcm8ySHJlR1QxbXl4VlZVU0xmaGxFYkZyOHcxU09ib21jd3ZPcm5MSXF1UW5LcTdBTzBMb2dlbWdjanlaUWF1LWJTVHF1Vm00U1RrVTRWYlE?oc=5",
-     "pubDate": "2026-12-23T09:00:00Z",
-     "source": "テレ東BIZ",
-     "summary": ""
-    },
-    {
-     "title": "円相場、１６１円７１～７２銭＝２３日午後５時現在",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SQ05KMlRtREpFRFVMWkN6al9KNDBTeFZCUzB1dGVCVUVKb0N4eFNjZzkxczNSX0dNT2FuLWh0Y1RRb1RkWEZvMi1YenNjWUNZU1Npdw?oc=5",
-     "pubDate": "2026-12-23T08:28:00Z",
-     "source": "時事通信ニュース",
-     "summary": ""
-    },
-    {
-     "title": "【↑】日経平均 大引け｜ 大幅続落、AI・半導体関連を中心に売り優勢 (12月23日)",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40RGpfVXBmUDR4ZHMzVFZ4eWgwSVRmMGhHaHg2TU1zb0Nib0F4dW9yTHJobnZENjd1eTItWW5SZjZNd2RxVXBheVlOVzVnU193dEdJM21CbWg0eXRoT0Ntag?oc=5",
-     "pubDate": "2026-12-23T08:13:43Z",
-     "source": "株探",
-     "summary": ""
-    },
-    {
-     "title": "チャートで振り返る2026年",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vbF8xVV9BWHJQM1JzRXlGbFg0dzRsNWgxWnpwZnZsUEpEUGFVS3NmWFI2cDQzTUQ5dUtQSXRLSnpoV2NBSko3VmR6ZkNqdzN5bkE?oc=5",
-     "pubDate": "2026-12-23T08:02:12Z",
-     "source": "Yahoo!ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "日経平均続落 世界の半導体需要、米輸出規制法案で「圧縮」の不安",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pNXQ2bzlxTm9aSWpRSXA0Nm1UT05SR05mdDgwcEZIZUhRRnhlQ0QxMmw0bUhfaXp1STNwckxEUXVPekNEcWNscnpraWZtOVdDYzFVSg?oc=5",
-     "pubDate": "2026-12-23T07:45:32Z",
-     "source": "日経CNBC online",
-     "summary": ""
-    },
-    {
-     "title": "（まとめ）日経平均は816円安の60,196円で続落 米国での半導体輸出規制法案可決の影響で関連株を中心に売りが優勢",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTUZ1QWdhczBaTWlTTnNWNGRYYkxQVnNxY2xNVFBuRDRrLW1QanJwejdxdGZrS1JVUDZJQ1R2NkRZV3lTWmNWRVRYZHJwaHNJbng2NNIBV0FVX3lxTFBNbDZPTEV3aWZfZFJQZGItTDR3b1UySHBGSFQyenZBXzV5TkZNNVFrN0RacEhDd0lmVm9ZZFBPUzZETWxWck1MaE1jOWVHWGlVdnBQdFQyQQ?oc=5",
-     "pubDate": "2026-12-23T07:27:00Z",
-     "source": "マネクリ",
-     "summary": ""
-    },
-    {
-     "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅続落、アドバンテストや東エレクが2銘柄で約478円分押し下げ(フィスコ)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBZRU5ON0JxbDduSEp6S0g5b2F2aUtBZ0Z6ZWRmeUVOUTRkdmVfU0FBZVRfVzVndzk4MTZoazZheFJhZFNrbmNCMGdGUFJZcVU2OFJfVEQ3b25NVFBMNkZRaXFtZXpCOHZvQno5UXJNTnNsS2ZVdkZVdS0zMGd0TVkxMjBlRmc?oc=5",
-     "pubDate": "2026-12-23T07:21:40Z",
-     "source": "Yahoo!ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "日経平均は続落、半導体株安で 米中リスクへの警戒も | ロイター",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3dxbHdqSDZBS1BEVFhzMk9ra3FIR2R2eEtGbzdfY3pwek9lMm1pR012MDdzcWROQUVkbnE0UUVPODhoajRjZ1pwZnkyV21DLUZSM0d4TTZxSEFJX1NiZnBzSzBnRzVTMElINTZxc2tzbngzNVNhWVpxSEZiWW8zVFc5M1pTZw?oc=5",
-     "pubDate": "2026-12-23T07:11:43Z",
+     "title": "日経平均は反発で寄り付く、米半導体株高が波及 伸び悩みも",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGN5ZlpETk1vU0c1bmF6bUdzSms1M2g5V18zdFZyMlRGWEU2Rk9QeEN5SmxFTnN0SGVJNTJuMm5YN3E0MUxIUkZGUTk4dFI5RlFxN0RtZU9YLUNqMVFUVzNtRFd1WWUyLTBMSnNZT1d0OGFRSnN6TGxOc2I4VzFEU0dyMzk4Zw?oc=5",
+     "pubDate": "2026-12-24T00:24:23Z",
      "source": "Reuters",
      "summary": ""
     },
     {
-     "title": "日経平均は続落、半導体株安で 米中リスクへの警戒も",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYXBnZEJHUXhFbWRfcW5rOUd6YlpQZDJEd2k1SFJFZ0YzVlhSd1V5cVZ4X1BvQlI1ZGlqREp0Y0ttTHJBU3NOUG5CaEFMd3RZZE1tVG1TdnVJQQ?oc=5",
-     "pubDate": "2026-12-23T07:10:00Z",
-     "source": "ニューズウィーク日本版",
-     "summary": ""
-    },
-    {
-     "title": "日経平均は大幅続落、半導体製造装置関連株が重しに／相場概況(フィスコ)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDgxdENoY0ozX0lxTHBzY3NqSkVTdVU1OUl1NE1vbjZ1Zk5xUHBpVGEyc0pxdC1lTGJTRHlva1d1aXMyS2xMbXJWUF83THZmcUYzLXBneUFJdml4MjVFNk1qT1QxMG01QV9TOGQxNXlOWmo0b0w1c296eEtBcEkwS203WkdiTkE?oc=5",
-     "pubDate": "2026-12-23T06:56:19Z",
+     "title": "日経平均は３日ぶり反発、半導体株に買い先行＝２４日寄り付き(ウエルスアドバイザー)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGh4bG1Ha2Q4VkpKY3FpTFVpQ2xvR1MyMElqQXY4eGV5aGFGZHlpTnhjU25Tb25SWFExZ0RUcWFQUEJWQzdyakFiMzNDaS0zMXJBSzRsRjVjMlJ6Y3BxUllfNTNQaXRXSTlOSXFvZEFXMFZOU2FDZ1hZd2IxUUMxYmlmU2M2Qzg?oc=5",
+     "pubDate": "2026-12-24T00:11:24Z",
      "source": "Yahoo!ファイナンス",
      "summary": ""
     },
     {
-     "title": "日経平均は大幅続落、ＴＯＰＩＸは３９００ポイント割れ＝２３日大引け(ウエルスアドバイザー)",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmtaS2hiQkNrWW5XT3R1TE4wd1g2cHIyYVJRU19SX3pyQnozZENTQTQ5NTFLZFR2QWRHdEFfcTJ0NVpuMDVPZTY5dmMwVTgyVjM5M2ZrTzhLel93bWxmLUNUOGt2dXluRkVWU2xyM1dITHpyWGVEbUtfSERwT01OZFNEdXlkVWc?oc=5",
-     "pubDate": "2026-12-23T06:50:58Z",
+     "title": "日経平均株価が反発、一時6万1000円上回る 米中貿易休戦の延長で",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZzdRMGZrSG4zTTczMktHRlliQ1JhVlhHVEdweVoxSjA4bkdJNjJ4MWtZZ0R5b0Y2VWtBamY0ZGpYcERHamltMExGY2c1Vi1tcjMwWk90SC12RzNXZEhnalVjTDROYXczQWQzbw?oc=5",
+     "pubDate": "2026-12-24T00:09:29Z",
+     "source": "日本経済新聞",
+     "summary": ""
+    },
+    {
+     "title": "日経平均が2日ぶり6万1000円台回復(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMk5xdWFJWm9WbTdiMVFOTDA0c2p0YlU5LXlxZ0ZIWFV6RFBIR3dpcUNLVG5aeW4tWHdSdGlmSGNfeVVEeUJqOXZSbElBTUs5Z0hhYXQ3VXVac25DalNnQVM1eDdXd3V3ajd5TVI2dDdUUnRoWUEyRy1pX2ZxcVBndDI3ZVo5dFE?oc=5",
+     "pubDate": "2026-12-24T00:06:53Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均の上げ幅が800円突破(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRS1hcms1VUlYay1IUmxCN2dqdmRuSlVhY0xhSmsyeHlXbm1hQUdOTEp0SE1TZHZGTzRVUGJkajhBNmFQNTZ4Uk5vMU1SVG9ycUYxVTZrd2xFdVFFS3JLcXpfSWlkNDVlbzZ6ZjlUdXBpM1daS1JrNTAwVTVXTUUzWmxBUzNLWTg?oc=5",
+     "pubDate": "2026-12-24T00:06:30Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均は782円高、寄り後は上げ幅拡大(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEp2Wm02anVoOUxIQnFnTVFaUmpjZ20xYXM2NzNTVlBocVRQQVFFckNIWUc5RVdqTkNLbWlOVmMwbTFOZ1hneHFtQjdBMjg1WHotdGM3b1V1RFZJczMzdTlfOHFrcWZaSkt3ZHlDNENNZUZmX01wM0EyX3h6ZktlakpCbVpnQVU?oc=5",
+     "pubDate": "2026-12-24T00:06:09Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、800円超高＝東京株式(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3FiSGRFeUY2cS1LNGlYVVppd2FubDZBWVduNGNZMng5T1JsX3JsM2xLSVoyTlFoYzc3MG41c2g0TS03bGNGQkFLTDlEQVotV1Jrbm1UTEw2TWxkNUtZWDRHWGJVc0dMTnRmdXRlVE9KRXo0ZXhWVGt1VU1McWVOVzNGRWxSOHc?oc=5",
+     "pubDate": "2026-12-24T00:06:01Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均の上げ幅が700円突破(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXVSTUJVTlhfVGNFSXZiOXF0Yk0weGw5ek1zOUdiZlJSdFVKTDRVTXMtUGdBVFkwUGVZcEJXeDhsZmk3WGtwdVRKUDgyVFpCSHBCYjRjMUd6ZnRkX2dDX0premNBME5qbjVRUmNnMGxwU1Z2Z0cxc3pZOFhEYVR6V09PUW1tR0E?oc=5",
+     "pubDate": "2026-12-24T00:05:45Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "円相場、１６１円８１～８１銭＝２４日午前９時現在",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94djg1WWsxQjhtbUpmV0Q5cWc2SExGMk92TGZGSGl5N0FRWUliejJMdTMwdVMwcXJyTWluaW9sdkMzLWI5RVJfcl9XTUcxNGs5RmVmRQ?oc=5",
+     "pubDate": "2026-12-24T00:05:00Z",
+     "source": "時事通信ニュース",
+     "summary": ""
+    },
+    {
+     "title": "日経平均の上げ幅が600円突破(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZFVUb3AxUWEtUUNvRHZ3aWR0VmpYYnJGaVVLQ1RzZm94bDBvMGgtRnFXcFBaZF9KS1lPZXBsLVM1Z1dhSm54TEF5RmlhY1g5Vzh4cXZneV9vaDRPRHJ5d08xLTJFNE5lRVoyTUFIelh1YWNGTU9MaGc4WWRNVDViQlZPdkU1aDQ?oc=5",
+     "pubDate": "2026-12-24T00:04:48Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、700円超高＝東京株式(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmJYbzd2enlMcW9PbE53TXFHbDZXb0FYY1hkX2wtc2s4b2hmbXJwdDRNdXN5MjZ2ZTVtcGhuQmtJOHVwaWYwbVh6eDBCVkFkYkh4d3FjSDA0cmh4TFg5NURobjNMajF5ZFdwZGs3VkxUSnBoNHlEamc0RXZscFRfYTZ1RGhYMEE?oc=5",
+     "pubDate": "2026-12-24T00:04:40Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均寄り付き：前日比490.62円高の60687.25円(フィスコ)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONTFQajJZNW1aYW9BaERvZjFocG9lUmN6YXZLeE5CQzlpc2dfRG9uZzBNS08wc1V1aFp2ZHRaZFBQMHVaT1I4YmFPUUgyQ3R6Y2Q2VUQ1a1hpYWY2YkNWTW45aDNxelNCWjZWMF9ORVZIOFJFNlBicWdNbWkzSk5uN1BId2wzN2s?oc=5",
+     "pubDate": "2026-12-24T00:04:05Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、600円超高＝東京株式(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmU3MHVaV3V4X3RoSkdFSjc4ZncyNWRyT2l0M2xlbjBXV195bmpEY2VqQU5sQmszaTY2alB2aDZOb1JUZmpTQnltSXRnUjluRXB3RzhIOFR5VmJ1QjllUW9vX3FBQnllT20xYTlsc1ZGd01pakVKQnhDN2RTVXBncXhkX2stQTg?oc=5",
+     "pubDate": "2026-12-24T00:04:05Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均の上げ幅が600円突破 投稿日時： 2026/12/24 09:04[株探]",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yOUZMWmMzVDZ5WDJrbkxUVENlMkx5d0N6aDRhZnpUMXg2ZWJBWkNZUFA1d19nNVhsQkR0VXFxUVpFcnZ6bmc?oc=5",
+     "pubDate": "2026-12-24T00:04:01Z",
+     "source": "みんかぶ",
+     "summary": ""
+    },
+    {
+     "title": "日経平均寄り付き：前日比490.62円高の60687.25円｜FX・為替ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Y0xReHp4eVEyNFpIY1c0Z1JkTmhaWEhpam94dDFBNUEtNUhXRVAyN2pMeVJLVlBjMVd2WW5UekF2RHl4NWhKLU9ORUFMVlcyRUE?oc=5",
+     "pubDate": "2026-12-24T00:04:00Z",
+     "source": "ザイFX！",
+     "summary": ""
+    },
+    {
+     "title": "日経平均24日寄り付き＝490円高、6万687円(株探ニュース)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRmhKTmQzTEhuUnFhVkRieGxaNGtuOW1NTXRRcDZDcmtmc2drSFBUQzE5WktEZm5Ha2tZVzlVbnIteXJnTWVzenZtaFhRSUloRVo0Y1IyVVgteEZJZ2tlWV9iczlMTV9hREdISTVwXzV1Zllxd2RUQVFad1JiRV9UNmFDTGJ4S2M?oc=5",
+     "pubDate": "2026-12-24T00:02:45Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、500円超高＝東京株式(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZHFibWFRbTVwS2hNbS05Z09kXzlHMFg5NEl1WG9VaEtpN1UwSExWaFhZX2dUZ1lfYUVsWkNzdEltcmQ4cWZhUHR0TUxyM1pDaHREYUNaZTNTbUVTY3JvX19MYWpqNV90cW9ZV2VSaEJKLW02U2JwT1N0WFQ5OEJBLWdQQkFEbjQ?oc=5",
+     "pubDate": "2026-12-24T00:02:16Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、490円62銭高の6万0687円25銭で始まる＝東京株式前場(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaENVck1EWFdtWExHLThULWl6NnJYNXdpUG1LSzRVQ00xaDF6akEySGhJT01xdXVQM184UExoOHdvTG45emtNbkFSQWFBU1RuNHh0NUVqYUFsR0JNWi1tYWg2cFFkeV9NcVZiNjRNN0JjZTU1VXF2S3dRR016aHViOGZKYWVDVlk?oc=5",
+     "pubDate": "2026-12-24T00:01:45Z",
+     "source": "Yahoo!ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "日経平均、400円超高＝東京株式(時事通信)",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRlVsYmZWdVBYRmNzN0ZoTkNJMjE5azRrYmktbmg5a2NnYzdob244ekFwVUdoS3NuZmZFUW5xSXJmUzJGUGx3Vk5ESlhPMmtHZDJETS10aGJDelF2V3dSVm5Fb2tNVWJ3aGZlZ1FRWDdRM1EtX0RCNzlnSVpyalRKWHFQczJzM0E?oc=5",
+     "pubDate": "2026-12-24T00:01:45Z",
      "source": "Yahoo!ファイナンス",
      "summary": ""
     }
@@ -903,143 +889,143 @@
    "sourceUrl": "https://news.google.com/rss/search?q=%E6%97%A5%E9%8A%80%20OR%20FRB%20OR%20%E9%87%91%E8%9E%8D%E6%94%BF%E7%AD%96%20OR%20%E5%88%A9%E4%B8%8A%E3%81%92%20OR%20%E5%88%A9%E4%B8%8B%E3%81%92%20OR%20%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%20OR%20%E7%89%A9%E4%BE%A1%20OR%20%E6%99%AF%E6%B0%97%20OR%20GDP%20OR%20%E7%B5%8C%E6%B8%88%E5%AF%BE%E7%AD%96&hl=ja&gl=JP&ceid=JP:ja",
    "items": [
     {
-     "title": "続く利上げ、奨学金の返済負担は大丈夫？ 貸与型は利率上限も、就職後の生活負担に",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXR2MTVWTng5bUU5SUhXb0ZVTkk5NXVJWEZmaFgyRHBWTF94Z0dhRHZ0Q1hZQzZ0Y0tZRUdzSkVtd3FGazI5eS13cWw3NUtTX2R5aGpiYlVYZmExdjRpZmtSREw1c1plVkVoQnRqNGRtYW1CLWFtSkRVaEpZNk9QMFFPLVFZdEVERU1VT0UxdllJUEYyYmYtUE5TUWVpVXc?oc=5",
-     "pubDate": "2026-12-23T20:00:03Z",
-     "source": "日本経済新聞",
-     "summary": ""
-    },
-    {
-     "title": "検証2026／日銀、年3回利上げ 物価目標2％定着へ",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LcE9qQlZSWkljVHhSTVV1dmk0dWw4TUI5Z0V3U2FtaE84dExFeWprUmpvM3gwSldwVTRuUFdMWWhvSFZXV3JGbHNwOWVhNWZMSWxsU3J5SVo?oc=5",
-     "pubDate": "2026-12-23T20:00:00Z",
-     "source": "日刊工業新聞",
-     "summary": ""
-    },
-    {
-     "title": "（金融政策、識者に聞く：下）１．５％、山登りなら７～８合目 ちばぎん総合研究所・前田栄治氏",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wNTNWZ2lmQlFLN0VlTWtMZ1U0LVlEZ2FDazFMUVhkQml0Z0hyYjNKaHJmRG5IQXZzamNBX092MTRUWThHOUdERkhZRzdoSkt4dDUwX3B4X1dWaDJmT204NXlsTEd6OEdBcTJXcWR3MFlZbzZqNTlWak9DUWpmUQ?oc=5",
-     "pubDate": "2026-12-23T20:00:00Z",
-     "source": "朝日新聞",
-     "summary": ""
-    },
-    {
-     "title": "FRB「利上げ後の利下げ」先読みする市場の危うさ、長期金利低下が招くインフレ長期化と米国株の大幅調整リスク",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kc1dSdGVMVXVXZ2pRM3lScVRjMDZNa2M4XzV5WVR2U2hMWlUzUmx2ZVd3Y3pDOUNxQTVqQlVNb1pFZDUyV1AwdEtxd1g?oc=5",
-     "pubDate": "2026-12-23T19:20:00Z",
-     "source": "ダイヤモンド・オンライン",
-     "summary": ""
-    },
-    {
-     "title": "米11月ＰＣＥ価格指数、前年比＋3.8％に鈍化 物価圧力なお根強く",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQSHFYZ0Y2UjZPVlhHQjhFNElvWklnaVB1eHB3eVJIUXJZOEI2QVhTTFpPVThRRGpFU1dOZFJzeUh6R1Q4ZWNXdjZ2Wm1TV3hIOURpWEM2TEVJSkpmbmQ5QTZSZjhiaHZ6Q3plblJ6akd1cUxqaEpndUkwYWpQZw?oc=5",
-     "pubDate": "2026-12-23T19:17:28Z",
-     "source": "Reuters",
-     "summary": ""
-    },
-    {
-     "title": "トマトがクリスマス商戦のインフレを4.68%に押し上げ、わずか15日間で58%値上がり",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOTZoMU83NXVXUzNINlN2MnhzeHZmSUtfc0dfVHFmeWxINHVqSnBEZUt0ZFk2Q1drS04zWWhJOUpzTjVxWHJjNC1YUVpMMGx4S1ljd1BYWS10UFgwUVg1TW1lRTFnckhqRm1rc1RNMFM3eHZE?oc=5",
-     "pubDate": "2026-12-23T18:55:00Z",
-     "source": "BigGo ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "原油価格が下落すれば、ＦＲＢの追加利上げの必要性が低下する可能性",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yd3c2SFlENnFxNUNBVHp3OE4yYVRiODFfaE9rak5YOEQ1ZlQ2MkhwMEF0WEtRX1J1dEREUmlOcW9KUndXVm9QRnlZQ2J6YTZiZlpZbGtZd2RuS1pPV3hwU3Zn?oc=5",
-     "pubDate": "2026-12-23T18:50:00Z",
-     "source": "株探",
-     "summary": ""
-    },
-    {
-     "title": "エコノミスト、ＦＲＢは２７年１月と３月に追加利上げを実施 その後は１１月に利下げに転じると予想",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ckNnWGNNaUVCYk8wLUFiYmpINHFoVmtueF8xa1RXbUkzVmgwYkxUci1VS3p5cEFpQ3ptX1llamo2N0lEUldpbllCTHpJRDZKTk1hNW5TMVYtU21tbDgzaWhB?oc=5",
-     "pubDate": "2026-12-23T18:21:00Z",
-     "source": "株探",
-     "summary": ""
-    },
-    {
-     "title": "タイ金融政策委員会、政策金利1.00%を全会一致で据え置き SME向け融資は縮小続くも経済に勢い",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5R3cwTUcxUXU2eXRCTXBweDJfbWRTZ0k4OUZ1dTVYekkxY3N6OU4wOW5zV0o3VzhSaUk0LURPMENnOVVweDlLY05NNnJFT0NTWHdIbThKcmhfb1lWbmozdlV0UnpKR1BLMXgzSHJtR0F2NDZl?oc=5",
-     "pubDate": "2026-12-23T17:05:00Z",
-     "source": "BigGo ファイナンス",
-     "summary": ""
-    },
-    {
-     "title": "米ＦＲＢ、来年初めに追加利上げ2回との観測強まる コアＰＣＥ加速（ロイター）",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5waDY1YTFOeXRBM1hKUUozQUZUY0pWSk43TnpzaVd3T0F3TU9kbXp6aHFjUC10M0RLaEg2UkFJZ3lyOUtSTkVGYUJvdzFlMVJYa2I3cm0xaGhmTGJBVFlPNVFLeEtyb2JZYVk1dm1UdnRWSzBLRVVLVk5CV3N6ZlE?oc=5",
-     "pubDate": "2026-12-23T16:40:33Z",
+     "title": "30億円超が連発…韓国球界で相次ぐ“インフレ契約”「価値があるのか」国際競争力の低下を自国も懸念（スポニチアネックス）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXd013YmhocW9iTjVKMjJLVW1zMVZkN3Jja0FtczlmMUZCOWkxUWQtcHZ0c1N1N2V2cG03M21hLTBqUUFHVlA1aVgxX05CNzdUTERMQzNyX211Q2M5MUphREtaVHdiUm96UDFVeGJyTGowZHBsWTJZWUZWaHNFa0E?oc=5",
+     "pubDate": "2026-12-24T00:16:46Z",
      "source": "Yahoo!ニュース",
      "summary": ""
     },
     {
-     "title": "米国株は小反発、PCE統計は利上げ継続を後押し－ドルは162円に接近",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdlFpQTh2a2xRcGZfbDlFczRNTnJrRVRRSnFRUkljV0NobnNYWEV6MW1XTjFiQ09NcnlBN21JWkNyclF6MDk0WXZxaUNFM21ORTNTSjZMcmN5QlF6QUV5UF93N0N1MVNDb2M4YXFtNnhlMVF3ZGhROWtWcThSSkpHZVo5OHV3SXB4SGtEMg?oc=5",
-     "pubDate": "2026-12-23T16:15:08Z",
+     "title": "11月企業向けサービス価格は前年比3.7％上昇、前月比0.1％低下＝日銀",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFQyeGlTX3ZZS2VOWDlUaG1ZelZib0ptT0U1eGQzN2Nfd0oyeHd3Q0ZhX1hMa2pwYy1FY1hJZUJLZS1ZSTJDRmdmbEVITlFSc0FmSFMwRmVMQmhrbzVCTm1idVpZMFlhSENIZl9WZEEtYXhqU0hxVlNFeFVERjVacGJuRXFtS0JSNjd0VTJDT20?oc=5",
+     "pubDate": "2026-12-23T23:58:22Z",
+     "source": "Reuters",
+     "summary": ""
+    },
+    {
+     "title": "カナダ中銀議事要旨：政策担当者全員が2.75%への利上げを支持、経済の余剰生産能力はほぼ吸収済みと指摘",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tY1hnM1dXSFpLN0Z2MHlyM2hpSG01M1dKQjBvenZMb3Z6dWpJQTlNTUgtNWoyeXdiTEpLUFFVMTYxUXUycTRtSTRJLTAwY1h2STNheW5oOGFGXzlFX1FTdk1fRFBSblowNEZSYVZILUtSU2d2?oc=5",
+     "pubDate": "2026-12-23T23:55:00Z",
+     "source": "BigGo ファイナンス",
+     "summary": ""
+    },
+    {
+     "title": "トランプ氏、米国の最大の問題は中国ではなくFRBと主張",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlVuSzhLMjU0ZUpiS2dzQTQzR0NNdkxzMHFOZ3dtN3pEYWZRM1Y5ZTBLV19NNUpxR2l1bkxqZ3dMRnFKQWFScTdDT3AtaUpjTUxRR0lrNk9NMmNKZ2FZdm1wcndzZjBUNjJMN09lbGFwUW90Qjd5N0pTdmpncWpVcWdWelBzVjhFQ0VTdXFB?oc=5",
+     "pubDate": "2026-12-23T23:54:41Z",
      "source": "Bloomberg.com",
      "summary": ""
     },
     {
-     "title": "米11月PCE物価3.8%上昇、コアは3年ぶり高水準 利上げ継続へ",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YMmtIbW00eWNKZjJJU2JNRF9VbkhKWGEzeFhNRWNPR1JGWWRPSkxNZXhjdWd6aW5yd2IyaFBtOWNETGtpQjBVbF8zTi11bmo0Qk90bEt0V0g5akRuZDhud2szbk5rOTlWd2tzWUx2TW56SUVF?oc=5",
-     "pubDate": "2026-12-23T15:25:00Z",
-     "source": "BigGo ファイナンス",
+     "title": "カナダ中銀、インフレ抑制へ利上げで意見一致＝議事要旨",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wcWtuMGpKZW5hUGJvMEpyMVJwTXNVV2FOVEluS3NNaHFGREZnNjZEeXJRMTNwX3dmZWxGaVl3R1FJaHRlMXZTcEhIdnR0UUdPM3g0UkVHYjhKaEpfRGdjN0NPTmVtNmdac1ZwdVdDYkJYS1lVOWJNUXM1SVNlUQ?oc=5",
+     "pubDate": "2026-12-23T23:45:43Z",
+     "source": "Reuters",
      "summary": ""
     },
     {
-     "title": "米7～9月期GDP確定値、年率4.3％増 3年ぶりの高成長を維持",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcmxBS1ZyMVBZXzF6SHQ5TlpVRW01dnM0dXZNTjVVZmZUaUU5SFItSmMwVTM5MW9vZm1IWFhjeWk5bnRhTDEtSjA2OF9iNFRFb3dEMGRkRmEzX0plaHVZWUxOazAxa3N3NkN6cUMwYk5ReG12?oc=5",
-     "pubDate": "2026-12-23T15:25:00Z",
-     "source": "BigGo ファイナンス",
+     "title": "FX/為替「ドル/円今日の見通し｜日銀総裁のXmasイヴ講演に注目」 外為どっとコム トゥデイ 2026年12月24日号",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCcmlZUzZSd0xyQjFCZ0lUWXlzR01nckltVThPSDN2eTFQSWRhWHU4R0JNNFRwb1VrYjl1TlE4VGdCR3poYmFQVEQwTEI5dHFZY2VlVkxjNlozNllac3ByaUNlNA?oc=5",
+     "pubDate": "2026-12-23T23:40:00Z",
+     "source": "外為どっとコム",
      "summary": ""
     },
     {
-     "title": "7〜9月の米GDP確定値、改定値と同じ実質4.3%増 3年ぶり高成長",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UOXBoQkp1T1pjS05RdFRxZWVmdjJfMEpHZGpQQ2g4bkN2NXVySzZWdlozT3ZkU1M5SGh1d3U2YlRWSmZXaGdOWGU0OXZwaUhqVnRmZXNNVkZwSU51cFlHUWJ3YWcxRUI4Y1JaNA?oc=5",
-     "pubDate": "2026-12-23T15:01:01Z",
-     "source": "日本経済新聞",
+     "title": "今日の為替市場ポイント：追加利上げへの思惑が強まれば円買いに振れる場面もありそう",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mZl9hbzhGNDJOTER1UzlnQzV1OFIyb01nQWZHNXpOT0ppdFVLTDlnc1lRem5EME8xV0NucDZyUjlyT1VXOUJWQ2cxbTBEOGJKaVltdnd2aF8yMU8xeU12bw?oc=5",
+     "pubDate": "2026-12-23T23:27:32Z",
+     "source": "株探",
      "summary": ""
     },
     {
-     "title": "米PCEはおおむね予想通り、利上げ路線に変更なし－市場関係者の見方",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tQThUUnVUYmxjRldwSjhNOFRLQ1cxTkMydm90T1BRSWtJMEZ3NDRxUmZlLTc4RjdzLVNhM0h2RFM5X0d4cVdKN3J2ODdyTE1CRkNWanRkS0hTN01DdF9kNjZ1QjZWLVpyeldjanNFWjd5dm5adGdV?oc=5",
-     "pubDate": "2026-12-23T14:58:41Z",
+     "title": "FRBが27年に利下げ転換とMUFG予想－米2年債利回りは年末3.75%を想定",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGFCbmRpd1ZHRmpaek5zbE5CMnpMWDV1VmtZQXJwY0lCSnRQR0g1bEhndlpKZm5kSEhzcG9aOW04NUF4d0FZeVFFYklYRnJnaE9FNkJjdE05bGVkeFdCZUZzSTZxY3BwV1FUdmZVRXF0RHBWVGdJZndxOGhoTzF4Zm83RG1MVVk5d2NrYTZB?oc=5",
+     "pubDate": "2026-12-23T23:22:56Z",
      "source": "Bloomberg.com",
      "summary": ""
     },
     {
-     "title": "米消費支出物価、11月は3.8%上昇 基調インフレは3年ぶり伸び",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DQW9oUFp1ZXk2czd1ZDJlc0UwbUdoUFlTUXFBeWt3UFR2Qm94bm5vVFFBREQxM2ZPcTAzTnJmVUNWYU16a3lLNXFXNUd3X0w0Z0xhNWlvWFU0ek5LRXZ2T1pfRnhRM1hSRUE0Ng?oc=5",
-     "pubDate": "2026-12-23T14:55:29Z",
-     "source": "日本経済新聞",
+     "title": "NY市場、161円台後半 FRBの利上げ意識しドル買い優勢",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpYmFLSG81b0kxV1FhQ1NCNHdhWHRLOUlsSi1JOEVaU0Y0SGRWVmY4MF9sbFd3bzVpcjZQUFJGVXhFOE5MU0M3aVlnQktFQTFGVldmVjg5ZXhEcTI4WTA2cThqOEkwZ0pa?oc=5",
+     "pubDate": "2026-12-23T23:10:55Z",
+     "source": "毎日新聞",
      "summary": ""
     },
     {
-     "title": "メキシコのインフレ率、4.68%に急上昇 トマトと航空運賃の高騰が要因",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVkU3Vy16UC1CcE5sRHA3S0dPQTB1MXBZVjJyNEtHTk1OSl9ENFZBazdPZ0J2TlM4NVBHSDJHQzBCMFg0TzdnbktIMnI3Y2U5eVVuTFpzT2xKSEF1Q3pkUmVZSEttV09ja01nTDN1SFU4OEto?oc=5",
-     "pubDate": "2026-12-23T14:55:00Z",
+     "title": "米PCE：インフレ高止まり、個人消費は減速⁉",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WX3BOVjFnLVNzVUpsXzBkQy1lbkZRWVJNcW1wOWp3MXN0N0xCR2hHWmFkS1pncE5pNGJpdGh0blA3YkZfVnNsS3JPSGFQREhrZFRSMG9rbWRPdw?oc=5",
+     "pubDate": "2026-12-23T23:10:00Z",
+     "source": "マネースクエア",
+     "summary": ""
+    },
+    {
+     "title": "福島県内景気、３カ月連続「横ばい圏内」 日銀経済概況",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43X1I2X2FFRFVBcnVFS2pfRmdYZDRkQzV1S05LaE5KeWRRbmc5OXRGNUpDaVRnUVZSSlZkTTc0SnhvY2U2S3NleVBtOA?oc=5",
+     "pubDate": "2026-12-23T23:00:00Z",
+     "source": "47NEWS",
+     "summary": ""
+    },
+    {
+     "title": "ドル円午前の為替予想、日銀総裁のXmasイヴ講演に注目 2026/12/24",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rbFJKdDBPamNUVjdfdmI2WnM2YkZsQ3dQMXVlaHNKWnIwM3hRYk1oNlJVc29FLWlqWVQySTR3OGRvSVlDZGJPWGxEZmpYSm00RHhtb1Ryd2VMZ09ObkZTenJWZw?oc=5",
+     "pubDate": "2026-12-23T22:27:00Z",
+     "source": "外為どっとコム",
+     "summary": ""
+    },
+    {
+     "title": "日銀総裁講演と企業向けサービス価格指数、24日の国内経済日程",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11NTllTHJPbDNveVRPajBZQUJFOUZEY0NVNnpHVlludl9vOFFmTlZvVnVaYUZTLUlMSTM5dFpvc1ZFb3NIV3JVZ0U2eWdKbERESWU0aDRvNTlJZVphOXZiWGtucndvcWRldFVCenlNNURiSFIt?oc=5",
+     "pubDate": "2026-12-23T22:25:00Z",
      "source": "BigGo ファイナンス",
      "summary": ""
     },
     {
-     "title": "米１１月物価３・８％上昇",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qU0NlRlZJUkVCQVlrUVpsclQ2Y1RXRUM0VXNxcVhROGJtUkJGQWZObGxiaURTc1ZhX0RlYkhKRTRqOHZzdUpuamRLZENkSmd6MFZJc1dLby1qSG8?oc=5",
-     "pubDate": "2026-12-23T14:33:05Z",
-     "source": "下野新聞社",
+     "title": "ユーロ安でドルが独走…利上げペースの差が円防衛を締め付ける",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lblFwYTFCX1FBeGRteWJjcjVaN3pIb1JCY0MzOGFLMlpTWURiOFVZTUlFcEZWUVN3R1ctaXdwLUZKM1RkMjBvSkdVY0FpTDhUd0drMGhLaENKa0Rka1pjczhWUDdXZ1lTUTdfNmZZc1VqOW9a?oc=5",
+     "pubDate": "2026-12-23T22:05:00Z",
+     "source": "BigGo ファイナンス",
      "summary": ""
     },
     {
-     "title": "米11月物価3・8％上昇 インフレ根強く",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tLUplTHp1S190Zk5RWl9XOVFUZlZpUXNoeWR6TEEzR1liZ0RxUkcwQXVycERONjM2WllFcmI3MlVBQVVTUDRzcTdNR2V1R2xlQkdJR0hMQjc4dw?oc=5",
-     "pubDate": "2026-12-23T14:28:16Z",
-     "source": "北海道新聞デジタル",
+     "title": "ＮＹ外為市場＝ドル小幅高、米指標受けＦＲＢ利上げ継続観測強まる",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iZndsOWdldWtRTnFtM3U5TDJHWjd2dXE1VXJlcHQ5V3BKTVM1NDRLanI5YVM1TzQ4Wk9OZ1F3ZVpNLXYxWFg5dmhBLTk4RXN6TTctN2xnVFRMdVg4M2lJZVdEX2V0aEQ5eU9PWktreGpjaU0tWUQ4djRTYjY2UQ?oc=5",
+     "pubDate": "2026-12-23T22:03:58Z",
+     "source": "Reuters",
      "summary": ""
     },
     {
-     "title": "ドル円、１６１円台後半で推移 ＰＣＥ価格指数はＦＲＢの１月利上げの見方温存＝ＮＹ為替序盤 -",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BTU9OeDNqX0RtMXFfTlJ4UmQzY1BSWWRTSmZtRU85eEh5REVLTGtsZTdEb2lwWXZvSGZrVUxUQmdreXR2MkV0MA?oc=5",
-     "pubDate": "2026-12-23T14:27:08Z",
-     "source": "みんかぶ FX/為替",
+     "title": "米国株式市場＝反発、エヌビディアがけん引 インフレへの警戒で不安定な値動き",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1YYkY4OV9HY0MyaHJvSnJwUVBjajVyTmoyQlVLTTNTWFNNQ0NubUxKdGtFWnNGc2dyVFJvU3JkQzdzb0lDVXJBMnhKMjFIc1Rvai1nT3JDQWdTMldtMDZiQmRkTHdHQ0VqVk5vdVdjelN6RWhoVUdIZHBDUVdtMWJhdGJvMTVaSUlPNGRFNGU?oc=5",
+     "pubDate": "2026-12-23T21:57:16Z",
+     "source": "Reuters",
+     "summary": ""
+    },
+    {
+     "title": "今日の注目スケジュール：企業向けサービス価格指数、景気一致指数、景気先行CI指数など",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5najZtVzFxV0xpX09IS0RsMnplX01MMVl5LTR4YUdZN09YUjllX19NYUVMejRxRktQWWRyUkFNN21YY3FzSDlCNUtGZHZyMTJ6NldUdjRTMlo0bUh4bGhqdA?oc=5",
+     "pubDate": "2026-12-23T21:30:00Z",
+     "source": "株探",
+     "summary": ""
+    },
+    {
+     "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「欧米は休場・短縮取引！植田総裁の経団連講演で2027年利上げヒントが出るか」2026年12月24日",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySjBoZWJ1d0hTakJTdGh3RXMyanlqZ3JJbDJhVEx0Z0lDRnlwWmxHYlYxOG9TTnM1UDlxSWY4OWV4eWJaVVIxMXBBcG5rZ2NrOXh6anF0bkJ4aWtvdjBOMnVVNA?oc=5",
+     "pubDate": "2026-12-23T21:19:00Z",
+     "source": "外為どっとコム",
+     "summary": ""
+    },
+    {
+     "title": "滋賀銀行、来年２月に金利引き上げ 日銀の追加利上げ受け",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwMFpVSlpPanBNY2MzU1lqWWpIMV9Pc1lGczdrOTJSSzRvNFd4UVRma1NlUV9JRDhwVTJFQlpVWXlJVHhIcDF5MVR6UExTMFlOUkcyNWNxa0JiU2M?oc=5",
+     "pubDate": "2026-12-23T21:00:00Z",
+     "source": "京都新聞デジタル",
+     "summary": ""
+    },
+    {
+     "title": "米物価、年初に燃料高の転嫁拡大か FRB「インフレ下で大幅値上げに」",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50SnF6eWFpN2h0UFNiSVpiN09kRnJpX2JZRHpvUUMyNm9maUYzbHIyNC1QQ1lvemJkbHhZMGJxRUotTjVINFFJX0NGWWVvWkdvWlo1RGx6UWU5b0F3RU1uNDNyMk5kcjhfZVR4bw?oc=5",
+     "pubDate": "2026-12-23T20:48:37Z",
+     "source": "日本経済新聞",
      "summary": ""
     }
    ]
@@ -1240,6 +1226,14 @@
      "company": "ハウス物流サービス"
     },
     {
+     "title": "F-LINE／カスハラ対応方針を策定、悪質行為には取引停止や契約解除も",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MY0RKbjVpd0ZiNUp1WEs5MDNaVE9WSUVPUEVNOGFqQzdyNGRJbHBXUU94dmR4Qlp2LXNOYTcwZjZkN3lKVnFpTjNRM2lKejlya3lxQg?oc=5",
+     "pubDate": "2026-10-02T07:00:00Z",
+     "source": "物流ニュースのLNEWS",
+     "summary": "",
+     "company": "F-LINE"
+    },
+    {
      "title": "日本グループ連結子会社間の組織再編に関するお知らせ",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBENFBSY0VqN3F2dy1nVXJrNXdueXA1SWxRaFNzYWpQN0VhREJDdndtUFlCSXA2eFBtbGI3SlJnTDE3VWoxamFORkdyOG04V1hDRGxGRDJrQ2oybWwtREh3RmpHeDN1OHlVRzh4RXFtMA?oc=5",
      "pubDate": "2026-07-23T07:00:00Z",
@@ -1254,14 +1248,6 @@
      "source": "日本経済新聞",
      "summary": "",
      "company": "菱友システムズ"
-    },
-    {
-     "title": "F-LINE／群馬県太田市で2.5万m2の物流施設開発、2027年6月完成予定",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tM2ZKVU0xanJRZmVDcXNXU0hFRVFIdjEtUEVBLWFaWGQ4Q0J3cVYyY0VSWkhwbnZJZkNEcWd6Y3UyTElicER6U2duTHVvTGw3SGNUbw?oc=5",
-     "pubDate": "2026-06-16T07:00:00Z",
-     "source": "物流ニュースのLNEWS",
-     "summary": "",
-     "company": "F-LINE"
     },
     {
      "title": "20250531 千葉営業所コンテナ注入訓練",
