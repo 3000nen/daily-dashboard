@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T08:48:01Z",
+  "updatedAt": "2026-12-28T19:28:44Z",
   "nikkei": {
     "price": 59947.27,
     "prevClose": 60245.04,
     "marketTime": 1798440303
   },
   "dow": {
-    "price": 50539.15,
-    "prevClose": 49781.23,
-    "marketTime": 1798138251
+    "price": 50528.5,
+    "prevClose": 50106.46,
+    "marketTime": 1798486123
   },
   "allCountry": {
     "price": 2895.0,
@@ -16,18 +16,18 @@
     "marketTime": 1798439400
   },
   "usdjpy": {
-    "price": 162.846,
+    "price": 162.612,
     "prevClose": 161.8,
-    "marketTime": 1798447680
+    "marketTime": 1798486123
   },
   "eurjpy": {
-    "price": 173.858,
+    "price": 173.528,
     "prevClose": 172.8,
-    "marketTime": 1798447680
+    "marketTime": 1798486123
   },
   "gold": {
-    "price": 3611.9,
+    "price": 3604.3,
     "prevClose": 3646.7,
-    "marketTime": 1798447059
+    "marketTime": 1798485520
   }
 }
