@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30T07:19:58.559791Z",
+ "updatedAt": "2026-12-30T15:42:48.849389Z",
  "sections": {
   "news": {
-   "sourceUrl": "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja",
+   "sourceUrl": null,
    "items": [
     {
      "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大",
@@ -214,7 +214,8 @@
      "source": "BBC",
      "summary": ""
     }
-   ]
+   ],
+   "stale": true
   },
   "work": {
    "sourceUrl": "https://www.lnews.jp/feed",
@@ -365,6 +366,13 @@
    "sourceUrl": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
    "items": [
     {
+     "title": "[ITmedia PC USER] AIはPCで“やりたいこと”をどう変えたのか？ AIエージェントが広がった2026年を振り返る",
+     "link": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
+     "pubDate": "2026-12-30T08:00:00Z",
+     "source": "",
+     "summary": "メールの返信から資料作成、動画編集まで、AIエージェントが仕事を引き受けるようになった2026年。その一方で、メモリやGPUの価格高騰はPCを遠い存在にした。クラウドのエージェントがどのPCからでも使える今、私たちは何…"
+    },
+    {
      "title": "[ITmedia News] 海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
      "pubDate": "2026-12-30T05:12:48Z",
@@ -503,18 +511,11 @@
      "pubDate": "2026-12-28T22:00:00Z",
      "source": "",
      "summary": "新年に目標を立てても、すぐに忘れてしまい長続きしません。目標設定や進捗管理を無理なく続けられる方法はありますか？"
-    },
-    {
-     "title": "[ITmedia ビジネスオンライン] 【2026年ヒット記事・CX編】AIで激変するマーケティング、現場でいま何が？",
-     "link": "https://www.itmedia.co.jp/business/articles/2612/29/news013.html",
-     "pubDate": "2026-12-28T22:00:00Z",
-     "source": "",
-     "summary": "ITmedia ビジネスオンラインのCXに関する専門コーナー「CX Experts」のヒット記事をまとめて紹介する。"
     }
    ]
   },
   "sports": {
-   "sourceUrl": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ja&gl=JP&ceid=JP:ja",
+   "sourceUrl": null,
    "items": [
     {
      "title": "東福岡が花園100勝 川越東を降し3回戦へ 全国高校ラグビー",
@@ -656,7 +657,8 @@
      "source": "Number Web",
      "summary": ""
     }
-   ]
+   ],
+   "stale": true
   },
   "gadget": {
    "sourceUrl": "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf",
@@ -804,7 +806,7 @@
    ]
   },
   "marketNews": {
-   "sourceUrl": "https://news.google.com/rss/search?q=%E6%9D%B1%E4%BA%AC%E6%A0%AA%E5%BC%8F%E5%B8%82%E5%A0%B4%20OR%20%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87%20OR%20%E5%86%86%E7%9B%B8%E5%A0%B4%20OR%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E6%A0%AA%E5%BC%8F%E5%B8%82%E5%A0%B4&hl=ja&gl=JP&ceid=JP:ja",
+   "sourceUrl": null,
    "items": [
     {
      "title": "日経平均株価、終値３０４円高の６万１０６０円…年末株価初の６万円台（読売新聞オンライン）",
@@ -946,10 +948,11 @@
      "source": "Reuters",
      "summary": ""
     }
-   ]
+   ],
+   "stale": true
   },
   "economyNews": {
-   "sourceUrl": "https://news.google.com/rss/search?q=%E6%97%A5%E9%8A%80%20OR%20FRB%20OR%20%E9%87%91%E8%9E%8D%E6%94%BF%E7%AD%96%20OR%20%E5%88%A9%E4%B8%8A%E3%81%92%20OR%20%E5%88%A9%E4%B8%8B%E3%81%92%20OR%20%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AC%20OR%20%E7%89%A9%E4%BE%A1%20OR%20%E6%99%AF%E6%B0%97%20OR%20GDP%20OR%20%E7%B5%8C%E6%B8%88%E5%AF%BE%E7%AD%96&hl=ja&gl=JP&ceid=JP:ja",
+   "sourceUrl": null,
    "items": [
     {
      "title": "ブラジル公的債務は31年にGDP比92%へ、財政目標達成でも膨張－国庫局",
@@ -1091,7 +1094,8 @@
      "source": "Yahoo!ニュース",
      "summary": ""
     }
-   ]
+   ],
+   "stale": true
   },
   "company": {
    "sourceUrl": "https://news.google.com/rss/search",
@@ -1320,7 +1324,8 @@
      "summary": "",
      "company": "小野運送店"
     }
-   ]
+   ],
+   "stale": true
   }
  }
 }
